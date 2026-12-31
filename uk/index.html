@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сесія після роботи</title>
+<link rel="alternate" hreflang="en" href="https://igorzhukov.github.io/anti-sitting-session/en/"><link rel="alternate" hreflang="es" href="https://igorzhukov.github.io/anti-sitting-session/es/"><link rel="alternate" hreflang="pt-BR" href="https://igorzhukov.github.io/anti-sitting-session/pt-br/"><link rel="alternate" hreflang="de" href="https://igorzhukov.github.io/anti-sitting-session/de/"><link rel="alternate" hreflang="fr" href="https://igorzhukov.github.io/anti-sitting-session/fr/"><link rel="alternate" hreflang="it" href="https://igorzhukov.github.io/anti-sitting-session/it/"><link rel="alternate" hreflang="pl" href="https://igorzhukov.github.io/anti-sitting-session/pl/"><link rel="alternate" hreflang="uk" href="https://igorzhukov.github.io/anti-sitting-session/uk/"><link rel="alternate" hreflang="ru" href="https://igorzhukov.github.io/anti-sitting-session/ru/"><link rel="alternate" hreflang="ja" href="https://igorzhukov.github.io/anti-sitting-session/ja/"><link rel="alternate" hreflang="ko" href="https://igorzhukov.github.io/anti-sitting-session/ko/"><link rel="alternate" hreflang="zh-Hans" href="https://igorzhukov.github.io/anti-sitting-session/zh-hans/"><link rel="alternate" hreflang="x-default" href="https://igorzhukov.github.io/anti-sitting-session/"><link rel="canonical" href="https://igorzhukov.github.io/anti-sitting-session/uk/">
+<meta name="description" content="Сторінка-тренування після робочого дня, 19 вправ: рухливість (присід, палиця через голову, прогин верху спини), сила кору й спини (бокова планка, bird dog, однорука планка, I-Y-T-W, тяга, тяга до обличчя, розгинання рук з-за голови), сила таза й стегон (міст, нога вгору і відведення ноги рачки, тяга на одній нозі, болгарський присід з гирею) і розтяжка (задня поверхня стегна, згиначі стегна, привідні, грудні). У кожної вправи сказано, що вона розтягує чи зміцнює, є варіанти від легкого до складного, анімована схема фігурки, дозування, посилання на показ. Групування за дією або за зоною тіла, відмітки виконаного, пауза анімації, таймер утримання.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141416);--ink:light-dark(#141416,#f2f2f0);--mute:light-dark(#5d5f66,#a3a5ad);
+--band:light-dark(#1d1e22,#0b0b0d);--bandink:#f2f2f0;--hot:light-dark(#d9480f,#ff7a3d);
+--line:light-dark(#d9d8d4,#34353b);--card:light-dark(#f6f5f2,#1c1d21);--done:light-dark(#e9e7e1,#232428);
+--figbg:light-dark(#ecebe6,#24252a);--fig:light-dark(#1d2430,#e6ebf1);--fig2:light-dark(#8e98a6,#7a8390);--fig3:light-dark(#566070,#9aa3af);
+--prop:light-dark(#cdd0d6,#3c3f46);--prop2:light-dark(#8f96a0,#6a707a);--wood:light-dark(#a0703c,#c99a64)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+header{background:var(--band);color:var(--bandink)}
+h1{font:800 clamp(34px,6vw,52px)/1.05 Archivo,system-ui,sans-serif;margin:0 0 12px}
+header p{margin:0;max-width:64ch;color:#c9cad0}
+.meter{display:flex;gap:10px;align-items:center;margin-top:22px;flex-wrap:wrap}
+.track{flex:1 1 220px;height:12px;background:#34353b;border-radius:6px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--hot);transition:width .3s}
+.meter b{font:800 20px Archivo,sans-serif}
+h2{font:800 clamp(24px,3.4vw,32px)/1.1 Archivo,sans-serif;margin:0 0 6px}
+.lead{margin:0 0 18px;color:var(--mute);max-width:70ch}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+li{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+li.ok{background:var(--done)}
+li.ok .nm{text-decoration:line-through;color:var(--mute)}
+li.ok .fig{opacity:.55}
+.fig{--t:var(--figbg);background:var(--t);aspect-ratio:16/10}
+.fig svg{display:block;width:100%;height:100%}
+svg text{font:600 7.5px Inter,sans-serif;fill:var(--mute)}
+.bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.hd{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.chk{width:44px;height:44px;border-radius:50%;border:2px solid var(--hot);background:transparent;color:var(--hot);font:800 18px Archivo,sans-serif;cursor:pointer}
+li.ok .chk{background:var(--hot);color:#fff}
+.chk:focus-visible,.btn:focus-visible,.lvb:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.nm{font:800 19px/1.2 Archivo,sans-serif;margin:0}
+.dose{font-weight:600;margin:2px 0 0;font-size:15px}
+.why{margin:0;font-size:15px;font-weight:600}
+.act{display:inline-block;font:800 12px/1 Archivo,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:5px 9px;border-radius:10px;margin-right:6px;vertical-align:1px}
+.act.s{background:light-dark(#dbe7fb,#1b2b45);color:light-dark(#1a47b8,#a8c8ff)}
+.act.z{background:light-dark(#fde5d8,#3a2418);color:light-dark(#8a2c06,#ffb48f)}
+.act.m{background:light-dark(#e4e3de,#2d2e34);color:var(--ink)}
+.sit{font-size:14px;color:var(--mute);margin:0;border-left:3px solid var(--line);padding-left:9px}
+.sit b{color:var(--ink);font-weight:600}
+.cap{font-size:13px;color:var(--mute);margin:0}
+.lv{display:flex;flex-wrap:wrap;gap:6px}
+.lvb{min-height:40px;padding:0 12px;border-radius:20px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;text-align:start}
+.lvb[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.how{margin:0;font-size:15px}
+.note{font-size:14px;color:var(--mute);margin:0}
+.src{font-size:13px;color:var(--mute);margin:0}
+.row{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:22px;border:0;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.play{background:var(--hot);color:#fff}
+.tmr{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.tmr.run{border-color:var(--hot);color:var(--hot)}
+.tag{font-size:13px;padding:3px 10px;border-radius:12px;background:light-dark(#fde5d8,#3a2418);color:light-dark(#8a2c06,#ffb48f);display:inline-block}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.rules div{border-top:3px solid var(--ink);padding-top:10px}
+.rules b{display:block;font:800 18px Archivo,sans-serif}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:inherit}
+footer p{margin:0 0 8px;max-width:80ch}
+.seg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 4px;color:var(--mute);font-size:14px}
+.gbtn{min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:transparent;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}
+.gbtn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gbtn:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.gh{font:800 clamp(22px,3vw,28px)/1.15 Archivo,sans-serif;margin:32px 0 4px}
+#groups .lead{margin-bottom:12px}
+.ghostbtn{background:transparent;color:#c9cad0;border:2px solid #3c3d43}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+<style>.langs{display:flex;flex-wrap:wrap;gap:4px 12px;margin:0 0 14px;font:600 13px/1.6 Inter,sans-serif}.langs a{color:#c9cad0;text-decoration:none}.langs a[aria-current]{color:#fff;text-decoration:underline}</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="var(--hot)"/></marker></defs></svg>
+<header class="band">
+ <div class="wrap">
+  <nav class="langs" aria-label="Language"><a href="../en/" hreflang="en" lang="en" data-l="en">English</a><a href="../es/" hreflang="es" lang="es" data-l="es">Español</a><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" data-l="pt-br">Português</a><a href="../de/" hreflang="de" lang="de" data-l="de">Deutsch</a><a href="../fr/" hreflang="fr" lang="fr" data-l="fr">Français</a><a href="../it/" hreflang="it" lang="it" data-l="it">Italiano</a><a href="../pl/" hreflang="pl" lang="pl" data-l="pl">Polski</a><a href="../uk/" hreflang="uk" lang="uk" data-l="uk" aria-current="page">Українська</a><a href="../ru/" hreflang="ru" lang="ru" data-l="ru">Русский</a><a href="../ja/" hreflang="ja" lang="ja" data-l="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko" data-l="ko">한국어</a><a href="../zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-l="zh-hans">简体中文</a></nav><h1>Сесія після роботи</h1>
+  <p>Розминка на мобільність, сила кору і вправи, що навантажують те, чого сидіння не дає. На кожній картці — що вправа розтягує чи зміцнює, варіанти від легкого до складного, анімована схема і кнопка з показом.</p>
+  <div class="meter" aria-live="polite"><div class="track"><div class="fill" id="fill"></div></div><b id="cnt">0 з 19</b><button class="btn ghostbtn" id="anim" type="button" aria-pressed="true">⏸ Пауза анімації</button><button class="btn ghostbtn" id="reset" type="button">Почати знову</button></div>
+ </div>
+</header>
+
+<section class="band" id="prog">
+ <div class="wrap">
+  <h2>Вправи</h2>
+  <p class="lead">Ідея «сидіння вкорочує одні м’язи й розтягує інші» (модель Янди) у вимірах не підтвердилась. Тому рамка інша: навантажити те, чого сидіння не дає, — розгинання стегна, тягу, розгинання грудного відділу.</p>
+  <div class="seg" role="group" aria-label="Групування вправ"><span>Групувати:</span><button class="gbtn" type="button" data-g="act">За дією</button><button class="gbtn" type="button" data-g="zone">За зоною тіла</button></div>
+  <div id="groups"></div>
+ </div>
+</section>
+
+<section class="band" id="safe" style="padding-top:0">
+ <div class="wrap">
+  <h2>Безпека</h2>
+  <div class="rules">
+   <div><b>Болить — зупинись</b>Сказано у відео 1. Наукового джерела нема.</div>
+   <div><b>Розтяжка — 3–4 з 10</b>За словами автора відео 1, більше — ризик травми. Джерела нема.</div>
+   <div><b>Повтори 8–12</b>Коли виходить на 1–2 більше — додай 2–10% ваги або переходь на наступний варіант (ACSM 2009). Два підходи — моя пропозиція.</div>
+   <div><b>Без «кобри»</b>Розгинання лежачи з відео 2 сюди не входить: сам автор каже, що з деякими грижами воно шкодить.</div>
+  </div>
+ </div>
+</section>
+<script>
+{
+/* ---------- figure engine: pose = angles of body segments ---------- */
+const L={t:44,n:15,ua:25,fa:23,th:34,sh:33,ft:11};
+const R=Math.PI/180;
+const go=(p,a,l)=>{let s=1;if(Array.isArray(a)){s=a[1];a=a[0]}return[p[0]+Math.cos(a*R)*l*s,p[1]+Math.sin(a*R)*l*s]};
+const dir=a=>[Math.cos(a*R),Math.sin(a*R)];
+const mv2=(p,d,l)=>[p[0]+d[0]*l,p[1]+d[1]*l];
+const aim=(p,q)=>Math.atan2(q[1]-p[1],q[0]-p[0])/R;
+/* two-link leg: hip joint s → ankle e; bend -1/+1 picks the knee side */
+const ik=(s,e,bend)=>{let d=Math.hypot(e[0]-s[0],e[1]-s[1]);const a=L.th,b=L.sh;d=Math.min(d,a+b-.01);
+ const al=Math.acos(Math.max(-1,Math.min(1,(a*a+d*d-b*b)/(2*a*d))))/R;const th=aim(s,e)+bend*al;const k=go(s,th,a);return[th,aim(k,e)]};
+function joints(P){
+ const hip=P.hip;let sh,mid=null;
+ if(P.tb){mid=go(hip,P.t[0],L.t/2);sh=go(mid,P.t[1],L.t/2)}else sh=go(hip,P.t,L.t);
+ const head=go(sh,P.n,L.n);
+ const w=P.w||0,hw=P.hw||0;
+ const arm=(a,side)=>{if(!a)return null;const s=[sh[0]+side*w,sh[1]];const e=go(s,a[0],L.ua);return[s,e,go(e,a[1],L.fa)]};
+ const leg=(l,side)=>{if(!l)return null;const s=[hip[0]+side*hw,hip[1]];const k=go(s,l[0],L.th);const an=go(k,l[1],L.sh);return[s,k,an,go(an,l[2]??0,L.ft)]};
+ return{hip,sh,head,mid,aF:arm(P.aF,-1),aN:arm(P.aN,1),lF:leg(P.lF,-1),lN:leg(P.lN,1),w,hw};
+}
+const f1=v=>v.toFixed(1);
+const pl=pts=>pts.map(p=>f1(p[0])+','+f1(p[1])).join(' ');
+const ln=(a,b,c,w)=>`<line x1="${f1(a[0])}" y1="${f1(a[1])}" x2="${f1(b[0])}" y2="${f1(b[1])}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const pll=(pts,c,w)=>`<polyline points="${pl(pts)}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const headSvg=(h,c,ghost,fc,nz=1)=>`<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="8.5" fill="${c}"${ghost?'':' stroke="var(--t)" stroke-width="2"'}/>`+(fc===undefined?'':`<polygon points="${pl([go(h,fc-26,8.3),go(h,fc,8.5+3.9*nz),go(h,fc+26,8.3)])}" fill="${c}"/>`);
+function body(P,ghost){
+ const J=joints(P);const front=!!P.w;
+ const c1=ghost?'var(--fig2)':'var(--fig)';const c2=ghost?'var(--fig2)':(front?'var(--fig)':'var(--fig3)');
+ const limb=(pts,c,wd,halo)=>{if(!pts)return'';let o='';
+  const one=(col,w)=>pll(pts.slice(0,3),col,w)+(pts[3]?ln(pts[2],pts[3],col,w-3):'');
+  if(halo)o+=one('var(--t)',wd+(P.hz||4));return o+one(c,wd)};
+ const torso=J.mid?[J.hip,J.mid,J.sh]:[J.hip,J.sh];
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ s+=limb(J.aF,c2,7.5)+limb(J.lF,c2,9);
+ if(front)s+=ln([J.sh[0]-J.w,J.sh[1]],[J.sh[0]+J.w,J.sh[1]],c1,10)+ln([J.hip[0]-J.hw,J.hip[1]],[J.hip[0]+J.hw,J.hip[1]],c1,11);
+ s+=pll(torso,c1,front?16:14);
+ s+=ln(J.sh,go(J.sh,P.n,6),c1,7);
+ const hs=headSvg(J.head,c1,ghost,P.fc,P.nz);
+ if(!P.ht)s+=hs;
+ s+=limb(J.lN,c1,9.5,!ghost&&!front)+limb(J.aN,c1,8,!ghost);
+ if(P.ht)s+=hs;
+ return s+'</g>';
+}
+/* side plank seen from the front: body is a diagonal, shoulders and hips stacked */
+function spDraw(P,ghost){
+ const c1=ghost?'var(--fig2)':'var(--fig)',c3=ghost?'var(--fig2)':'var(--fig3)';
+ const ft=[P.fx,138],legL=P.kn?L.th:L.th+L.sh;
+ const hip=mv2(ft,dir(P.eL+180),legL),sh=mv2(hip,dir(P.eT+180),L.t);
+ const nL=dir(P.eL-90),nT=dir(P.eT-90),nH=dir((P.eL+P.eT)/2-90);
+ const shU=mv2(sh,nT,12),shD=mv2(sh,nT,-12),hU=mv2(hip,nH,8),hD=mv2(hip,nH,-8);
+ const fD=mv2(ft,nL,-4),fU=P.lift?mv2(hU,dir(P.eL-P.lift),legL):P.stag?[ft[0]-18,ft[1]+1]:mv2(ft,nL,4);
+ const el=[shD[0],ft[1]],hd=mv2(sh,dir(P.eT+180),19);
+ const tel=[shU[0],shU[1]-L.ua],thd=[shU[0],shU[1]-L.ua-L.fa],fa=[el[0]-16,el[1]],sup=P.arm?[shD,el,[el[0]-9,el[1]+1]]:[shD,el,fa];
+ const stub=(p,c,w)=>P.kn?ln(p,mv2(p,dir(-35),24),c,w):'';
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ s+=ln(hD,fD,c3,9)+stub(fD,c3,6);
+ s+=ln(shU,shD,c1,10)+ln(hU,hD,c1,11)+ln(hip,sh,c1,16);
+ s+=(ghost?'':ln(hU,fU,'var(--t)',13.5))+ln(hU,fU,c1,9.5)+stub(fU,c1,6);
+ s+=(ghost?'':pll(sup,'var(--t)',12))+pll(sup,c1,8)+(P.arm?'':`<circle cx="${f1(fa[0])}" cy="${f1(fa[1])}" r="4.4" fill="${c1}"/>`);
+ s+=ln(sh,mv2(sh,dir(P.eT+180),7),c1,7)+headSvg(hd,c1,ghost);
+ s+=(ghost?'':pll([shU,tel,thd],'var(--t)',12))+pll([shU,tel,thd],c1,8);
+ return s+'</g>';
+}
+/* hands and knees in 3D (x = person's right, y = up, z = forward), seen from behind-left at ~32° and from ~35° above:
+   the working (right) thigh rotates out around the body's long axis, knee stays bent */
+const P3=(x,y,z)=>{const X=x*.848-z*.53,Z=x*.53+z*.848;return[120+1.1*X,150-1.1*(y*.819+Z*.574)]};
+const P3v=v=>P3(v[0],v[1],v[2]);
+function fhDraw(P,ghost){
+ const c1=ghost?'var(--fig2)':'var(--fig)',c3=ghost?'var(--fig2)':'var(--fig3)';
+ const ab=P.ab*R,e=(P.ex||0)*R,hl=P.hl||0;
+ const hipR=[9,34,0],hipL=[-9,34,0],shR=[16,48,41.7],shL=[-16,48,41.7];
+ const td=[Math.sin(ab),-Math.cos(ab),0],sd=[td[0]*Math.sin(e),td[1]*Math.sin(e),-Math.cos(e)];
+ const kR=hipR.map((v,i)=>v+34*td[i]),fR=kR.map((v,i)=>v+33*sd[i]),tR=fR.map((v,i)=>v+7*sd[i]);
+ const hL=[-16,5*hl,41.7];
+ const halo=(a,b,w)=>ghost?'':ln(a,b,'var(--t)',w+4);
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ s+=headSvg(P3(0,57,55),c1,ghost);
+ s+=ln(P3v(shR),P3(16,0,41.7),c3,7);
+ s+=halo(P3v(hipR),P3v(kR),10)+ln(P3v(hipR),P3v(kR),c1,10)+halo(P3v(kR),P3v(fR),8)+ln(P3v(kR),P3v(fR),c1,8)+ln(P3v(fR),P3v(tR),c1,6);
+ s+=ln(P3(0,34,0),P3(0,48,41.7),c1,20)+ln(P3v(shL),P3v(shR),c1,11)+ln(P3v(hipL),P3v(hipR),c1,15);
+ s+=halo(P3v(shL),P3v(hL),7.5)+ln(P3v(shL),P3v(hL),c1,7.5);
+ if(!ghost&&hl>.5){const h=P3v(hL);s+=`<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="8" fill="none" stroke="var(--hot)" stroke-width="1.8"/>`}
+ s+=halo(P3v(hipL),P3(-9,0,0),10)+ln(P3v(hipL),P3(-9,0,0),c1,10)+halo(P3(-9,0,0),P3(-9,0,-33),8)+ln(P3(-9,0,0),P3(-9,0,-33),c1,8)+ln(P3(-9,0,-33),P3(-9,0,-40),c1,6);
+ return s+'</g>';
+}
+const hand=(P,w)=>joints(P)[w][2];
+/* generic 3D view: x = person's right, y = up, z = person's forward; yaw turns the camera around y, pitch tilts it down */
+const PJ=(yaw,pitch,cx,cy,sc)=>{const ca=Math.cos(yaw*R),sa=Math.sin(yaw*R),cp=Math.cos(pitch*R),sp=Math.sin(pitch*R);
+ const f=(x,y,z)=>{const X=x*ca-z*sa,Z=x*sa+z*ca;return[cx+sc*X,cy-sc*(y*cp+Z*sp)]};
+ /* d: distance from the camera (larger = farther) */
+ f.d=(x,y,z)=>(x*sa+z*ca)*cp-y*sp;return f};
+const nrm=v=>{const l=Math.hypot(...v);return v.map(c=>c/l)};
+const add3=(p,d,l=1)=>p.map((c,i)=>c+d[i]*l);
+/* stick over the head: standing, seen from behind-left and a little from above, so the stick behind the back is in view.
+   The back is a broad panel: the stick in front of the hips hides behind it, the stick behind the back lies across it. */
+const SHY=30,SHP=14,PS=PJ(SHY,SHP,128,149,.95),PSd=(x,y,z)=>x*Math.sin(SHY*R)+z*Math.cos(SHY*R);
+const SW=19,SHL=60,shJ=P=>{const g=P.g,ph=P.ph*R,ex=g-SW,r=Math.sqrt(48*48-ex*ex);
+ const v=[ex,-r*Math.cos(ph),r*Math.sin(ph)],sR=[SW,111,0],sL=[-SW,111,0],hR=add3(sR,v,1);
+ return{sR,sL,hR,hL:add3(sL,[-v[0],v[1],v[2]],1),eR:add3(sR,v,.52),eL:add3(sL,[-v[0],v[1],v[2]],.52),y:hR[1],z:hR[2]}};
+/* the stick keeps its length for every grip: a narrower grip only moves the hands inward */
+const shStick=(J,c,w)=>ln(PS(SHL,J.y,J.z),PS(-SHL,J.y,J.z),c,w);
+function shDraw3(P,ghost){
+ const c1=ghost?'var(--fig2)':'var(--fig)',c3=ghost?'var(--fig2)':'var(--fig3)',q=v=>PS(...v);
+ const J=shJ(P),stick=shStick(J,'var(--wood)',7),behind=PSd(0,J.y,J.z)>0;
+ const back=pl([[-SW-2,114,0],[SW+2,114,0],[12,63,0],[-12,63,0]].map(q));
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ if(behind)s+=stick;
+ s+=pll([J.sR,J.eR,J.hR].map(q),c3,7.5);
+ s+=pll([[9,67,0],[9,4,0],[9,0,10]].map(q),c3,9);
+ const bc=ghost?c1:'color-mix(in srgb,var(--fig) 80%,var(--figbg))';
+ s+=`<polygon points="${back}" style="fill:${bc};stroke:${bc}" stroke-width="5" stroke-linejoin="round"/>`;
+ if(!ghost)s+=`<g opacity=".55">${ln(q([0,106,0]),q([0,70,0]),'var(--fig3)',2.2)}</g>`;
+ s+=ln(q([0,111,0]),q([0,120,0]),c1,7)+headSvg(q([0,128,0]),c1,ghost)+(ghost?'':(()=>{const hr=q([0,128.5,-1.5]),er=q([-8.6,127,0]);return `<ellipse cx="${f1(hr[0])}" cy="${f1(hr[1])}" rx="7.8" ry="7.8" fill="var(--fig3)"/><ellipse cx="${f1(er[0])}" cy="${f1(er[1])}" rx="2.4" ry="3.3" fill="var(--fig3)"/>`})());
+ s+=(ghost?'':pll([[-9,67,0],[-9,4,0],[-9,0,10]].map(q),'var(--t)',13))+pll([[-9,67,0],[-9,4,0],[-9,0,10]].map(q),c1,9.5);
+ if(!behind)s+=stick;
+ s+=(ghost?'':pll([J.sL,J.eL,J.hL].map(q),'var(--t)',15))+pll([J.sL,J.eL,J.hL].map(q),c1,8);
+ return s+'</g>';
+}
+/* phase caption: where the stick is now */
+const shCap=P=>{const t=P.ph<45?'спереду':P.ph>140&&P.ph<225?'над головою':P.ph>290?'за спиною':'';return t?`<text x="232" y="160" text-anchor="end" paint-order="stroke" stroke="var(--t)" stroke-width="4" style="font:800 15px Archivo,sans-serif;fill:var(--hot)">${t}</text>`:''};
+/* the arc runs just outside the path of the stick's near end, drawn on top; it stops short of the start and end positions; two heads: there and back */
+const shPath=(g,a,b)=>{const ex=g-SW,r=Math.sqrt(48*48-ex*ex)+10,pts=[];for(let t=a;t<=b;t+=5){const ph=t*R;pts.push(PS(-SHL,111-r*Math.cos(ph),r*Math.sin(ph)))}return 'M '+pts.map(p=>f1(p[0])+' '+f1(p[1])).join(' L ')};
+const shFloor=()=>`<polygon points="${pl([PS(-40,0,-38),PS(40,0,-38),PS(40,0,46),PS(-40,0,46)])}" fill="var(--prop)" opacity=".5"/>`;
+/* lunge family in 3D, seen 45° from behind-left: kneeling hip-flexor stretches and the split squat.
+   Right leg in front, left leg behind (the left side is nearer the camera). */
+const LY=45,LP=10,PL=PJ(LY,LP,140,146,1),PLv=v=>PL(v[0],v[1],v[2]),PLz=v=>v[0]*Math.sin(LY*R)+v[2]*Math.cos(LY*R);
+const sub3=(a,b)=>a.map((c,i)=>c-b[i]),dot3=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+ crs3=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],
+ rot3=(v,k,a)=>{const c=Math.cos(a*R),s=Math.sin(a*R),kv=crs3(k,v),d=dot3(k,v)*(1-c);return v.map((x,i)=>x*c+kv[i]*s+k[i]*d)};
+/* two-bone chain from root toward target; the middle joint bends toward pole */
+const ik3=(root,tg,l1,l2,pole)=>{const d=sub3(tg,root),L=Math.min(Math.hypot(...d),l1+l2-.01),u=nrm(d),a=(l1*l1-l2*l2+L*L)/(2*L),h=Math.sqrt(Math.max(0,l1*l1-a*a));
+ let p=sub3(pole,u.map(c=>c*dot3(pole,u)));p=nrm(p);return add3(add3(root,u,a),p,h)};
+/* torso frame: tw turns the chest toward the right (deg), lean tips it forward, side tips it to the right */
+const tors3=(pc,tw=0,lean=0,side=0)=>{let r=rot3([1,0,0],[0,1,0],tw),f=rot3([0,0,1],[0,1,0],tw),u=[0,1,0];
+ u=rot3(u,r,lean);f=rot3(f,r,lean);u=rot3(u,f,-side);r=rot3(r,f,-side);
+ const nk=add3(pc,u,40);return{pc,u,r,f,nk,sR:add3(add3(nk,r,19),u,-4),sL:add3(add3(nk,r,-19),u,-4),hd:add3(nk,u,17)}};
+/* arm from shoulder to a hand target; elbow out and back */
+const arm3=(T,side,hand,back=.45)=>{const s=side>0?T.sR:T.sL;return[s,ik3(s,hand,25,23,add3(T.r.map(c=>c*side),T.f,-back)),hand]};
+const leg3=(hip,ank,pole)=>[hip,ik3(hip,ank,34,33,pole),ank];
+/* 2D convex hull, and a point-in-hull test (for the torso silhouette) */
+const hull2=ps=>{const p=[...ps].sort((a,b)=>a[0]-b[0]||a[1]-b[1]),cr=(o,a,b)=>(a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]),lo=[],up=[];
+ for(const x of p){while(lo.length>1&&cr(lo[lo.length-2],lo[lo.length-1],x)<=0)lo.pop();lo.push(x)}
+ for(const x of p.reverse()){while(up.length>1&&cr(up[up.length-2],up[up.length-1],x)<=0)up.pop();up.push(x)}
+ return lo.slice(0,-1).concat(up.slice(0,-1))};
+const inHull=(pt,h)=>{let s=0;for(let i=0;i<h.length;i++){const a=h[i],b=h[(i+1)%h.length],c=Math.sign((b[0]-a[0])*(pt[1]-a[1])-(b[1]-a[1])*(pt[0]-a[0]));if(c){if(s&&c!==s)return false;s=c}}return true};
+/* any camera: limb segments, torso, head and kettlebell are sorted by distance and drawn far to near */
+function lgDraw(P,ghost){
+ if(ghost)return '';
+ const pj=P.pj||PL,q=v=>pj(...v),D=v=>pj.d(...v),T=P.T,it=[],put=(d,x)=>it.push([d,x]);
+ const avg=pts=>pts.reduce((a,b)=>add3(a,b)).map(c=>c/pts.length);
+ /* the side nearer the camera is dark with a wide outline; the far side is lighter */
+ /* P.lr: the right side is dark and the left side light, whatever the depth (the captions name the legs) */
+ const nearA=P.lr?false:D(T.sL)<=D(T.sR)+.5,nearL=P.lr?false:D(P.legL[0])<=D(P.legR[0])+.5;
+ const limb=(pts,w,nr)=>nr?pll(pts.map(q),'var(--t)',w+6)+pll(pts.map(q),'var(--fig)',w):pll(pts.map(q),'var(--t)',w+(P.lr?5:3))+pll(pts.map(q),P.lr?'var(--fig2)':'var(--fig3)',w-.5);
+ /* torso: hull of an oval ring at the chest and one at the pelvis */
+ const C=(v,a,b,c)=>add3(add3(add3(v,T.r,a),T.u,b),T.f,c),box=[];
+ for(let t=0;t<360;t+=30){const c=Math.cos(t*R),n=Math.sin(t*R);box.push(C(T.nk,19*c,0,9*n),C(T.pc,12*c,3,8*n))}
+ const hull=hull2(box.map(q)),td=D(avg([T.pc,T.nk]))+2;
+ const [hR,kR,aR]=P.legR,[hL,kL,aL]=P.legL,late=[];
+ const legs=[[[hR,kR],!nearL],[[kR,aR,P.toeR],!nearL],[[hL,kL],nearL],[[kL,aL,P.toeL],nearL]];
+ for(const [g,nr] of legs){const d=D(avg(g));put(d,limb(g,9.5,nr));
+  /* a thigh hidden behind the body stays readable as a dashed line */
+  if(g.length===2&&d>td&&inHull(q(avg(g)),hull))late.push(`<g stroke-dasharray="4 3" opacity=".9">${pll(g.map(q),'var(--fig3)',2.5)}</g>`)}
+ for(const [A,nr] of [[P.armL,nearA],[P.armR,!nearA]])if(A)for(const g of [[A[0],A[1]],[A[1],A[2]]])put(D(avg(g)),limb(g,8,nr));
+ const bc=`color-mix(in srgb,var(--fig) ${P.lr?60:80}%,var(--figbg))`,back=D(add3(T.nk,T.f))>D(T.nk);
+ put(td,`<polygon points="${pl(hull)}" style="fill:${bc};stroke:${bc}" stroke-width="5" stroke-linejoin="round"/>`+
+  (back?`<g opacity=".55">${ln(q(add3(T.nk,T.u,-5)),q(add3(T.pc,T.u,4)),'var(--fig3)',2.2)}</g>`:'')+ln(q(T.nk),q(add3(T.nk,T.u,9)),P.lr?bc:'var(--fig)',P.lr?8:7));
+ /* head: hair on top when the face looks away, behind it when the face looks at the camera; a nose in profile */
+ const fa=D(add3(T.hd,T.f))-D(T.hd),h=q(T.hd),nz=q(add3(T.hd,T.f,9)),dx=nz[0]-h[0],dy=nz[1]-h[1],pr=Math.min(1,Math.hypot(dx,dy)/9);
+ const hc=q(add3(add3(T.hd,T.f,-2.5),T.u,1.2)),hair=P.lr?'':`<ellipse cx="${f1(hc[0])}" cy="${f1(hc[1])}" rx="7.8" ry="7.8" fill="var(--fig3)"/>`;
+ const nose=pr>.45&&fa<.6?Math.atan2(dy,dx)/R:undefined;
+ put(D(T.hd),fa>-.35?headSvg(h,'var(--fig)',0,nose,pr*.45)+hair:hair+headSvg(h,'var(--fig)',0,nose,pr*.45));
+ /* a kettlebell behind the body shows as a dashed outline over it */
+ /* P.ring: a turn arrow around the chest; its back half passes behind the body */
+ if(P.ring){const c=add3(T.pc,[0,28,0]),pt=t=>add3(c,[31*Math.cos(t*R),0,31*Math.sin(t*R)]);
+  for(let t=320;t>140;t-=10)put(D(avg([pt(t),pt(t-10)]))-.5,ln(q(pt(t)),q(pt(t-10)),'var(--hot)',3.2));
+  put(D(pt(134))-.5,arr(`M ${q(pt(141)).map(f1).join(' ')} L ${q(pt(128)).map(f1).join(' ')}`))}
+ if(P.kb){const kd=D(P.kb);if(kd>td-2&&inHull(q(P.kb),hull))late.push(kbHid3(P.kb,pj));else put(kd-1,kb3(P.kb,pj,P.kbR))}
+ return it.sort((a,b)=>b[0]-a[0]).map(x=>x[1]).join('')+late.join('');
+}
+/* kettlebell: ball with a handle on top */
+const kb3=(c,pj=PL,r=8)=>{const p=pj(...c),h=pj(...add3(c,[0,r+2,0]));return `<path d="M ${f1(p[0]-5.5)} ${f1(p[1]-5)} Q ${f1(h[0])} ${f1(h[1]-7)} ${f1(p[0]+5.5)} ${f1(p[1]-5)}" fill="none" stroke="var(--t)" stroke-width="6"/><path d="M ${f1(p[0]-5.5)} ${f1(p[1]-5)} Q ${f1(h[0])} ${f1(h[1]-7)} ${f1(p[0]+5.5)} ${f1(p[1]-5)}" fill="none" stroke="var(--wood)" stroke-width="3"/><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${r}" fill="var(--wood)" stroke="var(--t)" stroke-width="2"/>`};
+const kbHid3=(c,pj=PL)=>{const p=pj(...c),h=pj(...add3(c,[0,11,0]));return `<g fill="none" stroke="var(--hot)" stroke-width="2.6" stroke-dasharray="4 3"><path d="M ${f1(p[0]-6)} ${f1(p[1]-6)} Q ${f1(h[0])} ${f1(h[1]-7)} ${f1(p[0]+6)} ${f1(p[1]-6)}"/><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="9.5"/></g>`};
+/* props, drawn first */
+const lgFloor=(z0=-60,z1=80,P=PL)=>`<polygon points="${pl([P(-55,0,z0),P(55,0,z0),P(55,0,z1),P(-55,0,z1)])}" fill="var(--prop)" opacity=".5"/>`;
+const box3=(x0,x1,y0,y1,z0,z1,P=PL)=>{const f=(pts,col)=>`<polygon points="${pl(pts.map(v=>P(...v)))}" fill="${col}" stroke="${col}" stroke-width="1" stroke-linejoin="round"/>`;
+ const m=[(x0+x1)/2,(y0+y1)/2,(z0+z1)/2],vis=v=>P.d(...v)<P.d(...m),sd='color-mix(in srgb,var(--prop2) 70%,var(--figbg))';
+ const F=[[[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0]],[[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]],[[x0,y0,z0],[x0,y0,z1],[x0,y1,z1],[x0,y1,z0]],[[x1,y0,z0],[x1,y0,z1],[x1,y1,z1],[x1,y1,z0]]];
+ return F.map((q,i)=>vis([0,1,2].map(j=>q.reduce((a,b)=>a+b[j],0)/4))?f(q,i<2?'var(--prop2)':sd):'').join('')+f([[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]],'var(--prop)')};
+/* split-squat camera: fits the bench and the figure (both poses) into the 256x160 frame */
+const bssCam=(yaw,pitch)=>{const p0=PJ(yaw,pitch,0,0,1),pts=[[0,132,0],[0,132,8],[9,3,41],[-21,106,-9],[21,106,9],[-21,106,9],[21,106,-9],[-30,30,0],[9,40,30]];
+ for(const x of[-26,8])for(const y of[0,31])for(const z of[-76,-40])pts.push([x,y,z]);
+ const P2=pts.map(v=>p0(...v)),xs=P2.map(p=>p[0]),ys=P2.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const sc=Math.min(.95,128/(y1-y0),196/(x1-x0));return PJ(yaw,pitch,142-sc*(x0+x1)/2,142-sc*y1,sc)};
+/* Bulgarian split squat: left foot back on a knee-high bench, right foot in front; k=0 top, k=1 bottom */
+const BA=[-9,35,-50],BF=[9,4,30],PQ=bssCam(110,13);
+const bssPose=(k,o={})=>{const pc=[0,lr(62,36,k),lr(0,-4,k)],hipL=add3(pc,[-9,0,0]),hipR=add3(pc,[9,0,0]);
+ const T=tors3(pc,lr(0,o.tw??0,k),lr(o.l0??2,o.l1??10,k),0),kR=ik3(hipR,BF,34,33,[0,.2,1]),kL=ik3(hipL,BA,34,33,[0,-1,.25]);
+ const hip=side=>add3(add3(add3(T.pc,T.r,14*side),T.u,10),T.f,-1),dn=s0=>[s0,add3(s0,[0,-1,-.06],25),add3(s0,[0,-1,-.06],48)];
+ let armL=arm3(T,-1,hip(-1),.8),armR=arm3(T,1,hip(1),.8),kb=null;
+ if(o.kb==='g'){const c=add3(add3(T.nk,T.u,-8),T.f,18);armL=arm3(T,-1,add3(c,T.r,-4));armR=arm3(T,1,add3(c,T.r,4));kb=add3(c,[0,-9,0])}
+ if(o.kb==='c'){armL=dn(add3(T.sL,[-5,0,0]));armL[0]=T.sL;armR=null;kb=add3(armL[2],[-2,-9,0])}
+ return{pj:PQ,lr:1,T,legR:[hipR,kR,BF],toeR:add3(BF,[0,-1,11]),legL:[hipL,kL,BA],toeL:add3(BA,[0,-3,-10]),armL,armR,kb,kbR:o.kb==='g'?9.5:8,ring:!!o.ring}};
+/* leg names under the front foot and over the rear foot */
+const bssLR=()=>{const f=PQ(9,0,38),b=PQ(-9,44,-60);return lbl(f[0],f[1]+13,'права','middle')+lbl(b[0],b[1]-6,'ліва','middle')};
+const bssBg=t=>lgFloor(-80,60,PQ)+box3(-26,8,0,31,-76,-40,PQ)+bssBench()+(t?[].concat(t).map((x,i)=>lbl(24,20+i*14,x)).join(''):'');
+/* bench caption on the bench side of the frame, along the bottom edge */
+const bssBench=()=>PQ(-9,0,-58)[0]>PQ(9,0,38)[0]?lbl(248,156,'лава на висоті коліна','end'):lbl(8,156,'лава на висоті коліна');
+/* up-down arrow in front of the chest, above the front knee */
+const bssUp=()=>arr(`M ${PQ(9,62,46).map(f1).join(' ')} L ${PQ(9,94,46).map(f1).join(' ')}`,1);
+/* the left shoulder comes forward: the torso turns toward the front (right) leg */
+const lr=(a,b,k)=>a+(b-a)*k;
+/* bird dog in the same view as the fire hydrant (P3): right arm forward, left leg back */
+const PB=PJ(70,30,142,122,1.25),PBv=v=>PB(v[0],v[1],v[2]);
+const bdJ=P=>{const aD=(t,x)=>nrm([x||0,-Math.cos(t*R),Math.sin(t*R)]),lD=(t,x)=>nrm([x||0,-Math.cos(t*R),-Math.sin(t*R)]);
+ const sR=[16,48,41.7],eR=add3(sR,aD(P.au,P.ax),25),hR=add3(eR,aD(P.af,P.fx??P.ax),23);
+ const pL=[-9,34,0],kL=add3(pL,lD(P.lt,P.lx),34),fL=add3(kL,lD(P.ls,P.sx??P.lx),33),tL=add3(fL,lD(P.ls,P.sx??P.lx),7);
+ return{sR,eR,hR,pL,kL,fL,tL}};
+function bdDraw(P,ghost){
+ const c1=ghost?'var(--fig2)':'var(--fig)',c3=ghost?'var(--fig2)':'var(--fig3)',J=bdJ(P);
+ const halo=(pts,w)=>ghost?'':pll(pts.map(PBv),'var(--t)',w+4);
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ s+=pll([J.sR,J.eR,J.hR].map(PBv),c3,7.5);
+ s+=pll([[9,34,0],[9,0,0],[9,0,-33]].map(PBv),c3,9)+ln(PB(9,0,-33),PB(9,0,-40),c3,6);
+ s+=headSvg(PB(0,45,60),c1,ghost);
+ s+=ln(PB(0,34,0),PB(0,48,41.7),c1,20)+ln(PB(-16,48,41.7),PB(16,48,41.7),c1,11)+ln(PB(-9,34,0),PB(9,34,0),c1,15);
+ s+=halo([J.pL,J.kL,J.fL],10)+pll([J.pL,J.kL,J.fL].map(PBv),c1,10)+ln(PBv(J.fL),PBv(J.tL),c1,6);
+ if(P.dot&&!ghost){const h=PBv(J.hR);s+=`<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="5.5" fill="var(--hot)"/>`}
+ s+=halo([[-16,48,41.7],[-16,0,41.7]],7.5)+ln(PB(-16,48,41.7),PB(-16,0,41.7),c1,7.5);
+ return s+'</g>';
+}
+const bdA=(a,b,lift,cut=0)=>{const p=PBv(a);let q=PBv(b);const c=[(p[0]+q[0])/2,Math.min(p[1],q[1])-(lift??18)];if(cut){const d=Math.hypot(q[0]-c[0],q[1]-c[1]);q=[q[0]-(q[0]-c[0])/d*cut,q[1]-(q[1]-c[1])/d*cut]}return arr(`M ${f1(p[0])} ${f1(p[1])} Q ${f1(c[0])} ${f1(c[1])} ${f1(q[0])} ${f1(q[1])}`)};
+/* path of a limb tip through the poses of a sequence, closed, with an arrowhead */
+const tipLoop=(seq,k)=>{const q=seq.map(P=>PBv(bdJ(P)[k]));return arr('M '+[...q,q[0]].map(p=>f1(p[0])+' '+f1(p[1])).join(' L '),0,2)};
+const loop=(v,sq)=>{const c=PBv(v);return sq?`<rect x="${f1(c[0]-7)}" y="${f1(c[1]-7)}" width="14" height="14" fill="none" stroke="var(--hot)" stroke-width="1.8"/>`:`<circle cx="${f1(c[0])}" cy="${f1(c[1])}" r="8" fill="none" stroke="var(--hot)" stroke-width="1.8"/>`};
+const BDbg=()=>`<polygon points="${pl([PB(-34,0,-70),PB(34,0,-70),PB(34,0,96),PB(-34,0,96)])}" fill="var(--prop)" opacity=".6"/>`+lbl(236,40,'вид збоку-ззаду','end');
+const BD0={au:0,af:0,lt:0,ls:90},BD1={au:95,af:95,lt:92,ls:92},BDT={au:-6.7,ax:-.35,af:-50.9,fx:-.52,lt:-47.5,lx:.18,ls:72,sx:-.06,dot:1};
+/* lying face down in 3D (x = person's right, y = up, z = toward the head), seen from behind the feet, a little to the left, ~42° above */
+let PV={a:72,p:45,D:0,cx:133,cy:104,s:.95};
+const P4=(x,y,z)=>{const ca=Math.cos(PV.a*R),sa=Math.sin(PV.a*R),cp=Math.cos(PV.p*R),sp=Math.sin(PV.p*R),X=x*ca-z*sa,Z=x*sa+z*ca,k=PV.D?PV.D/(PV.D+Z*cp-y*sp):1;return[PV.cx+PV.s*k*X,PV.cy-PV.s*k*(y*cp+Z*sp)]};
+const P4v=v=>P4(v[0],v[1],v[2]);
+function pnDraw(P,ghost){
+ const c1=ghost?'var(--fig2)':'var(--fig)',c3=ghost?'var(--fig2)':'var(--fig3)';
+ const arm=sd=>{const u=P.u*R,f=P.f*R,a=[sd*16,10,50],e=[a[0]+sd*25*Math.sin(u),15,a[2]+25*Math.cos(u)];return[a,e,[e[0]+sd*24*Math.sin(f),20,e[2]+24*Math.cos(f)]]};
+ const leg=sd=>[[sd*9,5,0],[sd*9,5,-34],[sd*9,5,-67],[sd*9,0,-73]];
+ const limb=(pts,c,w,halo)=>{const q=pts.map(P4v);return(halo&&!ghost?pll(q,'var(--t)',w+4):'')+pll(q,c,w)};
+ const shadow=pts=>ghost?'':`<polyline points="${pl(pts.map(v=>P4(v[0],0,v[2])))}" fill="none" stroke="var(--prop2)" stroke-opacity=".38" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const drop=h=>ghost?'':`<line x1="${f1(P4v(h)[0])}" y1="${f1(P4v(h)[1])}" x2="${f1(P4(h[0],0,h[2])[0])}" y2="${f1(P4(h[0],0,h[2])[1])}" stroke="var(--hot)" stroke-width="2.4" stroke-dasharray="3 2.2"/>`;
+ const aR=arm(1),aL=arm(-1);
+ const hc=P4(0,8,66),ha=aim(P4(0,8,60),P4(0,8,72));
+ let s=`<g${ghost?' opacity=".3"':''}>`;
+ s+=shadow(aR)+shadow(aL)+drop(aR[2])+drop(aL[2]);
+ s+=limb(aR,c3,7.5)+limb(leg(1),c3,9);
+ s+=ln(P4(0,7,50),P4(0,7,58),c1,7);
+ s+=`<g transform="translate(${f1(hc[0])},${f1(hc[1])}) rotate(${f1(ha)})"><ellipse rx="10.5" ry="8" fill="${c1}"${ghost?'':' stroke="var(--t)" stroke-width="2"'}/></g>`;
+ if(!ghost){const hr=P4(1,13,68),er=P4(-8.5,7,63);s+=`<ellipse cx="${f1(hr[0])}" cy="${f1(hr[1])}" rx="8" ry="4.6" transform="rotate(${f1(ha)} ${f1(hr[0])} ${f1(hr[1])})" fill="var(--fig3)"/><ellipse cx="${f1(er[0])}" cy="${f1(er[1])}" rx="2.6" ry="3.4" fill="var(--fig3)"/>`}
+ s+=ln(P4(0,5,0),P4(0,6,50),c1,20)+ln(P4(-16,8,50),P4(16,8,50),c1,11)+ln(P4(-9,5,0),P4(9,5,0),c1,15);
+ s+=limb(leg(-1),c1,9.5,1)+limb(aL,c1,8,1);
+ return s+'</g>';
+}
+const floor=(y=140)=>`<line x1="-80" y1="${y+4}" x2="340" y2="${y+4}" stroke="var(--prop2)" stroke-width="2"/>`;
+const rect=(x,y,w,h,r=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="var(--prop)"/>`;
+const wall=x=>`<rect x="${x-6}" y="-60" width="6" height="204" fill="var(--prop)"/>`;
+const bench=(x1,x2,top)=>rect(x1,top,x2-x1,8)+rect(x1+6,top+8,6,144-top-8,1)+rect(x2-12,top+8,6,144-top-8,1);
+const db=(p,a=0)=>`<g transform="translate(${f1(p[0])},${f1(p[1])}) rotate(${a})"><rect x="-9" y="-2" width="18" height="4" fill="var(--prop2)"/><rect x="-11" y="-6" width="5" height="12" rx="1.5" fill="var(--prop2)"/><rect x="6" y="-6" width="5" height="12" rx="1.5" fill="var(--prop2)"/></g>`;
+const plate=(p,r=11)=>`<circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="${r}" fill="var(--prop)" stroke="var(--prop2)" stroke-width="2"/><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="3" fill="var(--prop2)"/>`;
+const lbl=(x,y,t,a='start',fs)=>`<text x="${x}" y="${y}" text-anchor="${a}" paint-order="stroke" stroke="var(--t)" stroke-width="${fs?fs/2:4}"${fs?` style="font-size:${fs}px"`:''}>${t}</text>`;
+const arr=(d,two,sw=3.2)=>`<path d="${d}" fill="none" stroke="var(--hot)" stroke-width="${sw}" stroke-linecap="round" marker-end="url(#ah)"${two?' marker-start="url(#ah)"':''}/>`;
+
+/* ---------- pose interpolation for the animation ---------- */
+const ang=(x,y,k)=>{const d=((y-x)%360+540)%360-180;return x+d*k};
+const lin=(x,y,k)=>x+(y-x)*k;
+const pair=v=>Array.isArray(v)?v:[v,1];
+const seg=(x,y,k)=>{if(y===undefined)return x;if(Array.isArray(x)||Array.isArray(y)){const a=pair(x),b=pair(y);return[ang(a[0],b[0],k),lin(a[1],b[1],k)]}return ang(x,y,k)};
+function mix(a,b,k){const o={};
+ for(const key of new Set([...Object.keys(a),...Object.keys(b)])){const x=a[key],y=b[key];
+  if(x===undefined){o[key]=y;continue}if(y===undefined){o[key]=x;continue}
+  if(key==='hip')o[key]=[lin(x[0],y[0],k),lin(x[1],y[1],k)];
+  else if(key==='tb'||key==='ht'||key==='kn')o[key]=k<.5?x:y;
+  else if(key==='t'&&Array.isArray(x))o[key]=[ang(x[0],y[0],k),ang(x[1],y[1],k)];
+  else if(key==='t'||key==='n'||key==='fc')o[key]=seg(x,y,k);
+  else if(typeof x==='number')o[key]=lin(x,y,k);
+  else o[key]=x.map((v,i)=>seg(v,y[i],k));
+ }
+ return o}
+
+/* ---------- poses ---------- */
+const ST={hip:[120,73],t:-90,n:-90,fc:0,aF:[92,88],aN:[88,92],lF:[92,90,0],lN:[88,90,0]};
+const sup={hip:[150,132],t:180,n:180,fc:-90};
+const TOP={hip:[120,84],t:-90,n:-90,w:16,hw:9,lF:[92,90,90],lN:[88,90,90]};
+/* deep squat: feet stay, knees forward */
+const sqA={...ST,hip:[110,73],aF:[0,0],aN:[2,2]};
+const sqAnk=joints(sqA).lN[2];
+const sqP=(h,tt)=>({hip:h,t:tt,n:tt-5,fc:0,aF:[-3,0],aN:[0,2],lF:[...ik([h[0],h[1]],sqAnk,-1),0],lN:[...ik([h[0],h[1]],[sqAnk[0]+2,sqAnk[1]],-1),0]});
+/* lateral shift, front view: feet stay, only the hips travel, knee over the foot */
+const addP=h=>({hip:h,t:-90,n:-90,w:16,hw:9,aF:[110,-20],aN:[70,-160],lF:[...ik([h[0]-9,h[1]],[70,140],1),180],lN:[...ik([h[0]+9,h[1]],[180,140],-1),0]});
+/* kneeling hip flexor: rear leg is the near (dark) one */
+const hfA={hip:[92,104],t:-75,n:-80,fc:0,aF:[100,40],aN:[96,36],lN:[86,180,180],lF:[8,86,0]};
+const hfAnk=joints(hfA).lF[2];
+const hfFront=h=>[...ik(h,hfAnk,-1),0];
+
+const F={
+ ham:{vb:'50 28 192 120',bg:()=>floor(),
+  a:{...sup,aF:[-55,5],aN:[-60,8],lF:[0,0,-90],lN:[-90,0,-90]},
+  b:{...sup,aF:[-55,5],aN:[-60,8],lF:[0,0,-90],lN:[-90,-90,180]},
+  ar:arr('M 192 88 Q 192 60 164 56')},
+ sq:{vb:'20 -2 240 150',bg:()=>floor()+rect(160,14,8,130,2)+lbl(172,30,'опора'),
+  a:sqA,b:sqP([93,119],-66),ar:arr('M 50 40 L 50 104')},
+ hf:{vb:'20 26 192 120',bg:()=>floor()+rect(80,139,30,5,2)+lbl(152,60,'таз уперед','middle'),
+  a:hfA,b:{hip:[110,106],t:-92,n:-90,fc:0,aF:[100,40],aN:[96,36],lN:[112,180,180],lF:hfFront([110,106])},
+  ar:arr('M 132 70 L 166 70')},
+ add:{vb:'20 6 224 140',bg:()=>floor(),a:addP([125,91.5]),b:addP([113,107]),ar:arr('M 150 16 L 92 16',1)},
+ sp:{vb:'30 10 224 140',bg:()=>floor()+lbl(250,24,'вид спереду','end'),draw:spDraw,
+  a:{fx:200,eL:4,eT:44},b:{fx:200,eL:20,eT:20},ar:arr('M 120 142 L 120 118')},
+ bd0:{vb:'0 0 240 150',bg:()=>floor()+lbl(204,58,'рука','end')+lbl(14,82,'протилежна нога'),
+  a:{hip:[85,102],t:-8,n:[8,1.3],fc:60,aF:[[90,.88],[90,.88]],aN:[[90,.88],[90,.88]],lF:[90,180,180],lN:[90,180,180]},
+  b:{hip:[85,102],t:-8,n:[8,1.3],fc:60,aF:[-14,-14],aN:[[90,.88],[90,.88]],lF:[90,180,180],lN:[180,180,170]},
+  ar:arr('M 150 76 L 194 65')+arr('M 62 92 L 16 92')},
+ br:{vb:'20 30 192 120',bg:()=>floor()+`<line x1="44" y1="136.4" x2="146" y2="99.3" stroke="var(--hot)" stroke-width="1.6" stroke-dasharray="3 4"/>`+lbl(150,96,'одна лінія'),
+  a:{hip:[100,132],t:180,n:180,fc:-90,aF:[2,0],aN:[0,-2],lF:[-45,70,0],lN:[-47,72,0]},
+  b:{hip:[97.3,117],t:160,n:180,fc:-90,aF:[10,2],aN:[8,0],lF:[-20,80,0],lN:[-22,82,0]},
+  ar:arr('M 84 146 L 84 126')},
+ brh:{vb:'0 0 240 150',bg:()=>floor()+bench(8,64,110),
+  a:{hip:[92,132],t:-138.7,n:-120,fc:-60,aF:[32,8],aN:[30,10],lF:[-44,56,0],lN:[-41.6,53.6,0]},
+  b:{hip:[103,103],t:180,n:-135,fc:-60,aF:[-17,-3],aN:[-14,-1],lF:[2,88,0],lN:[0,90,0]},
+  fg:P=>db([P.hip[0],P.hip[1]-11]),ar:arr('M 124 126 Q 128 112 120 100')},
+ rdl:{vb:'0 4 224 140',bg:()=>floor(),
+  a:{...ST,hip:[112,73]},
+  b:{hip:[110,74],t:-12,n:-8,fc:40,aF:[95,90],aN:[92,90],lF:[172,176,90],lN:[88,95,0]},
+  ar:arr('M 122 18 Q 158 22 168 46')},
+ rdlb:{vb:'0 -4 240 150',bg:()=>floor(),
+  a:{hip:[115,71],t:-90,n:-90,fc:0,aF:[92,88],aN:[88,92],lF:[92,90,0],lN:[88,89,0]},
+  b:{hip:[95,74],t:-25,n:-18,fc:30,aF:[102,96],aN:[100,95],lF:[67,82,0],lN:[63,80,0]},
+  fa:P=>plate(hand(P,'aN')),ar:arr('M 106 60 Q 92 56 84 66')+lbl(70,48,'таз назад','middle')},
+ iytw:{vb:'14 0 236 172',draw:pnDraw,bg:()=>`<polygon points="${pl([P4(-26,0,-80),P4(26,0,-80),P4(26,0,112),P4(-26,0,112)])}" fill="var(--prop)" opacity=".6"/>`+lbl(20,18,'лежиш обличчям униз')+lbl(20,30,'пунктир: руки над підлогою'),
+  seq:[{u:7,f:7},{u:40,f:40},{u:90,f:90},{u:135,f:60}],
+  ls:['I','Y','T','W'],ar:''},
+ row:{vb:'10 10 224 140',bg:()=>floor(),
+  a:{hip:[90,132],t:-88,n:-90,fc:0,aF:[2,0],aN:[0,0],lF:[0,0,-80],lN:[-2,0,-80]},
+  b:{hip:[90,132],t:-92,n:-90,fc:0,aF:[118,-5],aN:[115,-8],lF:[0,0,-80],lN:[-2,0,-80]},
+  fg:P=>{const J=joints(P),h=J.aN[2],ft=J.lN[3];return ln(h,ft,'var(--prop2)',3)},
+  ar:arr('M 150 112 L 116 104.6')+lbl(186,104,'гума','middle')},
+ sap:{vb:'20 30 192 120',bg:()=>floor(),
+  a:{hip:[130,118],t:-168,n:[-168,1.3],fc:120,aF:[90,180],aN:[90,180],lF:[12,12,90],lN:[11,11,90]},
+  b:{hip:[130,118],t:-168,n:[-168,1.3],fc:120,aF:[200,200],aN:[90,180],lF:[12,12,90],lN:[11,11,90]},
+  ar:arr('M 70 80 Q 50 78 38 86')},
+ pec:{vb:'-8 -6 256 152',bg:()=>floor()+`<rect x="110" y="-60" width="12" height="204" fill="var(--prop)" opacity=".55"/>`+rect(106,-60,20,50,1)+lbl(102,4,'дверний проріз','end'),
+  a:{hip:[124,73],t:-90,n:-90,fc:0,aF:[90,90],aN:[[180,.33],-90],lF:[90,90,0],lN:[90,90,0]},
+  b:{hip:[140,73],t:-80,n:-78,fc:0,aF:[88,90],aN:[[184,1],-90],lN:[112,98,0],lF:[70,100,0]},
+  ar:arr('M 166 30 L 194 30')}
+};
+/* variants built from base figures */
+F.sqf={...F.sq,bg:()=>floor()};
+F.sqd={...F.sq,bg:()=>floor(),b:sqP([88,130],-62)};
+F.hfa={...F.hf,vb:'10 -8 246 154',a:{...F.hf.a,ht:1,aN:[-80,-90]},b:{...F.hf.b,ht:1,aN:[-95,-100]},bg:()=>floor()+rect(80,139,30,5,2)+lbl(160,40,'рука вгору','middle')};
+F.hfs={...F.hf,vb:'0 26 192 120',bg:()=>floor()+rect(4,121,64,23,4)+rect(0,90,14,54,4)+lbl(38,112,'диван чи крісло','middle')+lbl(152,60,'таз уперед','middle'),
+ a:{...hfA,lN:[86,-150,180]},b:{hip:[104,104],t:-92,n:-90,fc:0,aF:[100,40],aN:[96,36],lN:[aim([104,104],joints({...hfA,lN:[86,-150,180]}).lN[1]),-150,180],lF:hfFront([104,104])}};
+F.hfw={...F.hf,bg:()=>floor()+wall(88)+rect(80,138,30,5,2)+lbl(152,60,'таз уперед','middle'),
+ a:{...hfA,lN:[86,-90,-90]},b:{hip:[110,102],t:-92,n:-90,fc:0,aF:[100,40],aN:[96,36],lN:[116,-90,-90],lF:hfFront([110,102])}};
+F.bss={vb:'0 0 256 160',draw:lgDraw,gh:[],bg:()=>bssBg('')+bssLR(),pk:k=>bssPose(k),ar:bssUp()};
+F.bssg={...F.bss,bg:()=>bssBg(['гиря','перед грудьми'])+bssLR(),pk:k=>bssPose(k,{kb:'g'})};
+F.bssc={...F.bss,bg:()=>bssBg(['гиря в лівій руці','(бік задньої ноги)'])+bssLR(),pk:k=>bssPose(k,{kb:'c'})};
+F.bssr={...F.bss,bg:()=>bssBg(['поворот','до передньої ноги'])+bssLR(),pk:k=>bssPose(k,{kb:'c',tw:45,l1:20,ring:1})};
+/* 3D figures animate through pk; a and b are its end poses for the first frame */
+for(const k of ['bss','bssg','bssc','bssr']){F[k].a=F[k].pk(0);F[k].b=F[k].pk(1)}
+const SHq=g=>[{g,ph:10},{g,ph:182},{g,ph:330},{g,ph:182}];
+F.sh={vb:'20 -12 216 178',draw:shDraw3,bg:()=>shFloor()+lbl(24,160,'широкий хват'),seq:SHq(47),hold:.35,mv:1.1,st:2,fa:shCap,ar:arr(shPath(47,30,300),1)};
+F.shp={...F.sh,bg:()=>shFloor()+lbl(24,160,'широкий хват'),seq:[{g:47,ph:10},{g:47,ph:182}],st:1,ar:arr(shPath(47,30,165),1)};
+F.shm={...F.sh,bg:()=>shFloor()+lbl(24,160,'середній хват'),seq:SHq(36),ar:arr(shPath(36,30,300),1)};
+F.shn={...F.sh,bg:()=>shFloor()+lbl(24,160,'вузький хват'),seq:SHq(26),ar:arr(shPath(26,30,300),1)};
+F.add1={...F.add,b:addP([119,99])};
+F.add3={...F.add,b:addP([110,114])};
+F.spk={...F.sp,bg:()=>floor()+lbl(250,24,'вид спереду, на колінах','end'),a:{fx:166,eL:6,eT:45.5,kn:1},b:{fx:166,eL:28,eT:28,kn:1}};
+F.spa={...F.sp,bg:()=>floor()+lbl(250,24,'пряма рука, стопа попереду','end'),a:{fx:210,eL:6,eT:62,arm:1,stag:1},b:{fx:210,eL:31.6,eT:31.6,arm:1,stag:1},ar:arr('M 128 142 L 128 112')};
+F.spa2={...F.spa,bg:()=>floor()+lbl(250,24,'пряма рука, стопи разом','end'),a:{fx:210,eL:6,eT:62,arm:1},b:{fx:210,eL:31.6,eT:31.6,arm:1}};
+F.spl={...F.sp,a:F.sp.b,b:{...F.sp.b,lift:24},ar:arr('M 212 124 Q 216 104 202 94')};
+F.spal={...F.spa2,bg:()=>floor()+lbl(250,24,'пряма рука, нога вгору','end'),a:F.spa2.b,b:{...F.spa2.b,lift:24},ar:arr('M 226 114 Q 232 92 218 80')};
+F.bd={vb:'14 6 236 160',draw:bdDraw,bg:BDbg,a:BD0,b:BD1,ar:bdA([16,22,46],[16,40,84],2)+bdA([-9,4,-20],bdJ(BD1).fL,8)};
+const BDS=[{...BD1,au:103,af:103,ax:.12,lt:84,ls:84,lx:-.12},{...BD1,au:103,af:103,ax:-.12,lt:84,ls:84,lx:.12},{...BD1,au:87,af:87,ax:-.12,lt:100,ls:100,lx:.12},{...BD1,au:87,af:87,ax:.12,lt:100,ls:100,lx:-.12}];
+F.bds={...F.bd,bg:()=>BDbg()+lbl(20,22,'повільні кола чи квадрати'),hold:.15,mv:.5,seq:BDS,ar:tipLoop(BDS,'hR')+tipLoop(BDS,'tL')};
+F.bdt={...F.bd,bg:()=>BDbg()+lbl(20,22,'кулак до коліна під тілом'),a:BD1,b:BDT,ar:bdA(bdJ(BD1).hR,bdJ(BDT).hR,-40,10)+bdA(bdJ(BD1).fL,bdJ(BDT).kL,-6,10)};
+F.bre={...F.br,bg:()=>floor(),a:F.br.b,b:{...F.br.b,lN:[-20,-20,-70]},ar:arr('M 150 104 Q 162 88 158 76')};
+F.br1={...F.br,bg:()=>floor(),a:{...F.br.a,lN:[-40,-40,-90]},b:{...F.br.b,lN:[-20,-20,-70]}};
+F.qk={...F.bd0,bg:()=>floor(),ar:arr('M 66 140 Q 40 136 38 110'),
+ a:{...F.bd0.a},b:{...F.bd0.a,lN:[180,-90,180]}};
+F.qkd={...F.qk,fa:P=>plate(joints(P).lN[1],6)};
+const FHbg=()=>`<polygon points="${pl([P3(-30,0,-50),P3(30,0,-50),P3(30,0,64),P3(-30,0,64)])}" fill="var(--prop)" opacity=".6"/>`+lbl(226,70,'вид ззаду-збоку','end');
+F.fh={vb:'30 56 200 125',draw:fhDraw,bg:FHbg,a:{ab:0},b:{ab:80},ar:arr('M 172 162 Q 200 150 200 118')};
+F.fhx={...F.fh,seq:[{ab:0},{ab:80},{ab:80,ex:90},{ab:80}],hold:.5,mv:.8,st:2,gh:{ab:0},ar:arr('M 172 162 Q 200 150 200 118')+lbl(226,176,'розігни','end')};
+F.fhh={...F.fh,bg:()=>FHbg()+lbl(36,166,'ліва долоня')+lbl(36,176,'над підлогою'),a:{ab:0,hl:1},b:{ab:80,hl:1}};
+F.rdld={...F.rdl,fa:P=>db(hand(P,'aN'),90)};
+F.plank={...F.sap,a:F.sap.a,b:F.sap.a,ar:''};
+const STF={...TOP,hip:[120,62]};
+F.iytws={vb:'-6 -42 262 190',bg:()=>floor()+lbl(0,136,'стоячи, вид спереду'),
+ seq:[{...STF,aF:[-90,-90],aN:[-90,-90]},{...STF,aF:[-125,-125],aN:[-55,-55]},{...STF,aF:[180,180],aN:[0,0]},{...STF,aF:[135,-112],aN:[45,-68]}],
+ ls:['I','Y','T','W'],ar:''};
+/* thoracic extension: the chain is closed to a fixed hand / elbow point */
+const reach=(mid,E,r,lo,hi)=>{const c=(lo+hi)/2;let b=lo,bd=1e9;for(let a=lo;a<=hi;a+=.25){const q=go(mid,a,22),d=Math.abs(Math.hypot(E[0]-q[0],E[1]-q[1])-r)+.02*Math.abs(a-c);if(d<bd){bd=d;b=a}}return b};
+const txH=[172,58],txAk=[100,140];
+const txW=(aa,t1,t0,n,fc)=>{const mid=go(go(txH,aa+180,48),t1+180,22),hip=go(mid,t0+180,22);
+ return{hip,tb:1,t:[t0,t1],n,fc,aF:[aa,aa],aN:[aa,aa],lF:[...ik(hip,[txAk[0]-3,140],-1),0],lN:[...ik(hip,txAk,-1),0]}};
+/* animate a chain figure by its parameters, not by blending two poses: contacts stay put */
+const lp=(a,b,k)=>a.map((v,i)=>Array.isArray(v)?v.map((w,j)=>lin(w,b[i][j],k)):lin(v,b[i],k));
+const txK=[148,138],txE=[186,103];
+const txB=(th,t0,lo,hi,fa,n,fc)=>{const hip=go(txK,th+180,34),mid=go(hip,t0,22),t1=reach(mid,txE,25,lo,hi),ua=aim(go(mid,t1,22),txE);
+ return{hip,tb:1,t:[t0,t1],n,fc,aF:[ua,fa],aN:[ua,fa],lF:[th,180,180],lN:[th,180,180]}};
+const txD=[190,138],txDa=[95,138];
+const txV=(hip,t0,lo,hi,n,fc)=>{const mid=go(hip,t0,22),t1=reach(mid,txD,48,lo,hi),aa=aim(go(mid,t1,22),txD);
+ return{hip,tb:1,t:[t0,t1],n,fc,aF:[aa,aa],aN:[aa,aa],lF:[...ik(hip,[txDa[0]-3,txDa[1]],-1),0],lN:[...ik(hip,txDa,-1),0]}};
+const txR=(t1,n,ua,fa)=>({hip:[152,133],tb:1,t:[198,t1],n,fc:-90,ht:1,aF:[ua,fa],aN:[ua-2,fa],lF:[-45,65,0],lN:[-47,67,0]});
+F.txw={vb:'10 0 224 150',bg:()=>floor()+wall(178)+lbl(96,22,'груди вниз','middle'),
+ a:txW(19.7,-40.75,-50,-40,10),b:txW(-33.3,2.75,25,-10,70),pk:k=>txW(...lp([19.7,-40.75,-50,-40,10],[-33.3,2.75,25,-10,70],k)),ar:arr('M 108 28 Q 124 42 122 68')};
+F.txb={vb:'40 30 200 125',bg:()=>floor()+bench(170,238,107)+lbl(236,52,'стілець чи диван','end'),
+ a:txB(95,-40,-63,-3,-100,-15,40),b:txB(40,10,-66.5,-6.5,-110,[60,1.3],150),pk:k=>txB(...lp([95,-40,-63,-3,-100,[-15,1],40],[40,10,-66.5,-6.5,-110,[60,1.3],150],k)),fa:P=>{const h=hand(P,'aN');return `<circle cx="${f1(h[0])}" cy="${f1(h[1])}" r="4.6" fill="var(--prop2)" stroke="var(--t)" stroke-width="1.5"/>`},
+ ar:arr('M 146 92 Q 128 90 122 104')+lbl(132,78,'таз назад','middle')};
+F.txp={vb:'20 30 200 125',bg:()=>floor(),
+ a:{hip:[85,102],tb:1,t:[-8,-8],n:[8,1.3],fc:60,aF:[[90,.88],[90,.88]],aN:[[90,.88],[90,.88]],lF:[90,180,180],lN:[90,180,180]},
+ b:{hip:[85,102],tb:1,t:[45,20],n:[28,1],fc:160,ht:1,aF:[22,10],aN:[21,10],lF:[90,180,180],lN:[90,180,180]},
+ ar:arr('M 150 122 L 184 122')+lbl(160,70,'таз над колінами, груди вниз','middle')};
+F.txd={vb:'40 30 200 125',bg:()=>floor()+lbl(232,52,'груди до ніг','end'),
+ a:txV([121.2,76.9],41.6,1.5,81.5,60,135),b:txV([126,82],70,18.75,98.75,[30,.8],130),pk:k=>txV(...lp([[121.2,76.9],41.6,1.5,81.5,[60,1],135],[[126,82],70,18.75,98.75,[30,.8],130],k)),ar:arr('M 178 92 Q 172 106 160 112')};
+F.txr={vb:'60 60 180 95',bg:()=>floor()+lbl(132,72,'ролик під лопатками','middle'),
+ fg:()=>`<circle cx="131" cy="136" r="8" fill="var(--prop)" stroke="var(--prop2)" stroke-width="2"/>`,
+ a:txR(198,200,-95,121.6),b:txR(158,180,-110,105),ar:arr('M 84 100 Q 74 114 80 128')};
+
+/* cable column: stack of plates with a pulley; side view */
+const column=(x,py)=>`<rect x="${x}" y="-60" width="16" height="204" rx="2" fill="var(--prop)"/>`+[0,1,2,3,4,5].map(i=>`<rect x="${x+2}" y="${104+i*6}" width="12" height="5" rx="1" fill="var(--prop2)"/>`).join('')+`<circle cx="${x+(x>100?-2:18)}" cy="${py}" r="5" fill="var(--prop)" stroke="var(--prop2)" stroke-width="2.5"/>`;
+const cable=(a,b)=>ln(a,b,'var(--prop2)',2.5);
+/* face pull: stands facing the column (right), cable at shoulder height (ACE) */
+const rope=(h,q)=>{const d=Math.hypot(q[0]-h[0],q[1]-h[1])||1,k=[h[0]+(q[0]-h[0])*15/d,h[1]+(q[1]-h[1])*15/d];
+ return ln(k,[h[0],h[1]-3],'var(--wood)',3)+ln(k,[h[0],h[1]+3],'var(--wood)',3)+ln(k,q,'var(--prop2)',2.5)};
+const jdot=p=>`<circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="4.6" fill="var(--fig)" stroke="var(--t)" stroke-width="2.5"/>`;
+const FPS={hip:[92,74],t:-90,n:-90,fc:0,lF:[84,96,0],lN:[86,94,0],hz:9};
+/* the elbow travels straight back at shoulder height, so the arm is built from points, not angles */
+const armTo=(sh,e,h)=>[[aim(sh,e),Math.hypot(e[0]-sh[0],e[1]-sh[1])/L.ua],[aim(e,h),Math.hypot(h[0]-e[0],h[1]-e[1])/L.fa]];
+const fpPose=k=>{const sh=[92,30],l=(p,q)=>[p[0]+(q[0]-p[0])*k,p[1]+(q[1]-p[1])*k];
+ return{...FPS,aN:armTo(sh,l([117,30],[80,36]),l([140,30],[102,29])),aF:armTo(sh,l([117,30.6],[81.5,36.4]),l([140,30.6],[103.5,29.6])),k}};
+const FPE=fpPose(1);
+F.fp={vb:'20 -8 210 156',bg:()=>floor()+column(198,30)+lbl(190,16,'блок на висоті плечей','end'),
+ a:fpPose(0),b:FPE,pk:fpPose,
+ fg:P=>rope(hand(P,'aN'),[196,30]),fa:P=>jdot(joints(P).aN[1]),ar:arr('M 162 46 L 128 46')+lbl(150,70,'лікті назад,','middle')+lbl(150,84,'кисті до плечей','middle')};
+F.fpb={...F.fp,bg:()=>floor()+wall(206)+`<circle cx="200" cy="30" r="3" fill="var(--prop2)"/>`+lbl(194,16,'гума на рівні плечей','end'),
+ fg:P=>ln([200,30],hand(P,'aN'),'var(--prop2)',2.5)};
+/* elbows out, hands to the ears: seen from behind, the column ahead of the person */
+const FPR={hip:[120,66],t:-90,n:-90,w:16,hw:9,lF:[92,90,90],lN:[88,90,90]};
+F.fpw={vb:'20 -30 210 178',gh:[],bg:()=>floor()+`<rect x="104" y="-24" width="32" height="168" rx="3" fill="var(--prop)"/>`+[0,1,2,3,4].map(i=>`<rect x="108" y="${110+i*6}" width="24" height="5" rx="1" fill="var(--prop2)"/>`).join('')+lbl(24,-18,'кисті до вух,')+lbl(24,-4,'лікті в сторони')+lbl(226,-18,'блок попереду','end')+lbl(226,-4,'вид ззаду','end'),
+ a:{...FPR,aF:[[175,.2],[-5,.3]],aN:[[5,.2],[185,.3]]},b:{...FPR,aF:[[180,.85],[-42,1.05]],aN:[[0,.85],[-138,1.05]]},
+ fg:P=>{const J=joints(P),k=[120,8];return ln(k,J.aF[2],'var(--wood)',3)+ln(k,J.aN[2],'var(--wood)',3)},
+ fa:P=>{const J=joints(P);return jdot(J.aF[1])+jdot(J.aN[1])},
+ ar:arr('M 100 34 L 78 32')+arr('M 140 34 L 162 32')};
+/* overhead extension: back to the column (left), split stance, slight lean forward; elbow above the head */
+const OHS={hip:[118,76],t:-80,n:-78,fc:0,lN:[64,98,0],lF:[114,110,0]};
+F.oh={vb:'10 -46 236 188',bg:()=>floor()+column(22,44)+lbl(44,-36,'спиною до блоку'),
+ a:{...OHS,aF:[[-106,1.3],128],aN:[[-104,1.3],130]},b:{...OHS,aF:[[-77,1.3],-70],aN:[[-75,1.3],-68]},
+ fg:P=>rope(hand(P,'aN'),[40,44]),fa:P=>jdot(joints(P).aN[1]),ar:arr('M 96 -12 Q 102 -36 128 -38')+lbl(244,18,'лікті біля голови','end')};
+const OHD={hip:[118,77],t:-90,n:-90,fc:0,lN:[62,96,0],lF:[116,112,0]};
+F.ohd={vb:'10 -46 236 188',bg:()=>floor()+lbl(240,136,'стоячи в розножці','end'),
+ a:{...OHD,aF:[[-107,1.3],168],aN:[[-105,1.3],166]},b:{...OHD,aF:[[-102,1.3],-94],aN:[[-100,1.3],-92]},
+ fa:P=>jdot(joints(P).aN[1])+db(hand(P,'aN'),90),ar:arr('M 84 8 Q 82 -22 104 -40')+lbl(140,4,'лікті вгору, нерухомі')};
+
+const big=t=>`<text x="210" y="40" style="font:800 40px Archivo,sans-serif;fill:var(--hot)">${t}</text>`;
+
+/* ---------- exercises: what it does, what is measured about sitting, variants easy → hard ---------- */
+const V1='https://www.youtube.com/watch?v=RTXTceCypV8&t=',V2='https://www.youtube.com/watch?v=f7HLP96HVNM&t=';
+const ACE='https://www.acefitness.org/resources/everyone/exercise-library/';
+const A=[
+ {id:'ham',l:1,n:'Задня поверхня стегна лежачи',d:'2 × 10, натяг 3–4 з 10',v:V1,t:32,
+  act:'s',m:'задню поверхню стегна',
+  x:'Тримай стегно під 90° руками, розгинай коліно, носок на себе.',
+  nolv:'Складніша робота для задньої поверхні стегна — тяга на одній нозі.'},
+ {id:'sq',l:1,n:'Глибокий присід з перекатами',v:V1,t:183,
+  act:'m',m:'кульшові суглоби, коліна, гомілкостоп',
+  x:'Таз нижче колін, коліна над носками. У присіді перекочуйся з ноги на ногу, п’яти на підлозі.',
+  lv:[{k:'З опорою',f:'sq',d:'≈ 1 хвилина',h2:'Тримайся за стіл чи дверну раму.'},
+      {k:'Без опори',f:'sqf',d:'≈ 1 хвилина',h2:'Руки вперед для балансу.'},
+      {k:'Глибше',f:'sqd',d:'≈ 1 хвилина',h2:'З кожним разом трохи нижче.'}]},
+ {id:'hf',l:1,n:'Розтяжка згиначів стегна',
+  act:'s',m:'згиначі стегна: клубово-поперековий і прямий м’яз стегна',
+  x:'Заднє коліно на підлозі, таз підкрути й подай уперед, корпус вертикально.',
+  lv:[{k:'Випад на коліні',f:'hf',d:'30–45 с × 2–5 на бік',h2:'Руки на передньому стегні.',u:ACE+'142/kneeling-hip-flexor-stretch/',w:'ACE'},
+      {k:'Рука вгору',f:'hfa',d:'30–45 с × 2–5 на бік',h2:'Те саме, плюс рука вгору з нахилом убік.',u:ACE+'142/kneeling-hip-flexor-stretch/',w:'ACE'},
+      {k:'Нога на дивані',f:'hfs',d:'30–45 с на бік',h2:'Коліно на підлозі біля дивана чи крісла, задня стопа на сидінні.'},
+      {k:'Гомілка на стіні',f:'hfw',d:'2 × 10 з фіксацією, натяг 3–4 з 10',h2:'Коліно біля стіни, гомілка вгору по стіні.',v:V1,t:328}]},
+ {id:'sh',l:1,n:'Палиця через голову',v:V1,t:460,
+  act:'m',m:'плечі; розтягує грудні й передню дельту',
+  x:'Руки прямі. Палиця від стегон уперед-угору, над головою — за спину до сідниць і тим самим шляхом назад. Поперек не прогинай.',
+  lv:[{k:'Півамплітуди',f:'shp',d:'2–3 × 10',h2:'Широкий хват, лише до голови й назад.'},
+      {k:'Широкий хват',f:'sh',d:'2–3 × 10 щодня',h2:'Повна амплітуда, руки широко.'},
+      {k:'Середній',f:'shm',d:'2–3 × 10 щодня',h2:'Руки ближче.'},
+      {k:'Вузький',f:'shn',d:'2–3 × 10 щодня',h2:'Руки якомога ближче, без болю.'}]},
+ {id:'tx',l:1,n:'Прогин верху спини',
+  act:'m',m:'грудний відділ хребта: розгинання; плечі над головою',
+  x:'Прогинається верх спини, не поперек: прес злегка напружений.',
+  lv:[{k:'Руки на стіні',f:'txw',d:'15–20 с × 3–4',h:15,h2:'Долоні на стіні, руки прямі. Таз назад, груди вниз між руками.',u:'https://backmusclesolutions.com/blogs/the-ql-blawg/thoracic-extension-exercises',w:'Back Muscle Solutions'},
+      {k:'Лікті на стільці',f:'txb',d:'5–10 повільних повторів',h2:'На колінах, лікті на сидінні. Таз назад до п’ят, видих — прогни верх спини, назад уперед.',u:'https://www.acefitness.org/resources/pros/expert-articles/7960/thoracic-mobility-exercises-to-address-shoulder-pain/',w:'ACE'},
+      {k:'Поза цуценяти',f:'txp',d:'20–30 с',h:20,h2:'З рачок пройди руками вперед. Таз над колінами, лоб на підлогу чи рушник.',u:'https://www.acefitness.org/resources/pros/expert-articles/4857/4-yoga-poses-that-should-be-part-of-your-cool-down/',w:'ACE'},
+      {k:'Руки й ноги на підлозі',f:'txd',d:'3–5 повільних повторів',h2:'З упору лежачи таз назад-угору, тіло — перевернуте V, голова між руками. Потім груди до ніг. Коліна можна трохи зігнути.',u:ACE+'18/downward-facing-dog/',w:'ACE'},
+      {k:'Зал: ролик',f:'txr',d:'1–5 повторів у кожній точці',h2:'Лежачи, ролик під лопатками, руки за головою, лікті вперед. Прогнись через ролик, повернись, посунь ролик вище — до основи шиї.',u:'https://www.acefitness.org/resources/pros/expert-articles/7960/thoracic-mobility-exercises-to-address-shoulder-pain/',w:'ACE'}]},
+ {id:'add',l:1,n:'Бічні перекати в широкому присіді',v:V1,t:593,
+  act:'s',m:'привідні м’язи (внутрішня поверхня стегна)',
+  x:'Стопи вдвічі ширше таза і стоять на місці — рухається лише таз. Коліно над стопою, друга нога пряма.',
+  lv:[{k:'Неглибоко',f:'add1',d:'2–3 × (5 + 5)'},
+      {k:'До 90°',f:'add',d:'2–3 × (5 + 5)',h2:'Опорне коліно під 90°.'},
+      {k:'Нижче 90°',f:'add3',d:'2–3 × (5 + 5)',h2:'Таз нижче коліна.'}]},
+ {id:'sp',l:2,n:'Бокова планка',v:V2,t:333,h:10,
+  act:'z',m:'бічні м’язи кору: косі, квадратний м’яз попереку',
+  x:'Тисни рукою в підлогу з усієї сили, таз не провисає, тіло однією лінією. Вільна рука вгору або на стегні. Відпочинок 10–60 с.',
+  lv:[{k:'На колінах, на передпліччі',f:'spk',d:'10 с на бік',h2:'Рука зігнута під 90°, кулак. Коліна зігнуті, стопи одна на одній. Найлегший старт.',t:361,u:ACE+'99/side-plank-modified/',w:'ACE'},
+      {k:'Прямі ноги, на передпліччі',f:'sp',d:'10 с на бік',h2:'Ноги прямі, стопи одна на одній, рука досі під 90°.',t:420,u:ACE+'101/side-plank-with-straight-leg/',w:'ACE'},
+      {k:'Пряма рука, стопа попереду',f:'spa',d:'10 с на бік',h2:'Рука пряма, долоня (сильнішим — кулак) на підлозі. Верхня стопа стоїть попереду.',t:426},
+      {k:'Пряма рука, стопи разом',f:'spa2',d:'10 с на бік',h2:'Рука пряма, стопи одна на одній.',t:440},
+      {k:'Передпліччя, нога вгору',f:'spl',d:'10 с на бік',h2:'На передпліччі, верхня нога піднята.',t:469,u:ACE+'101/side-plank-with-straight-leg/',w:'ACE'},
+      {k:'Пряма рука, нога вгору',f:'spal',d:'10 с на бік',h2:'Рука пряма, верхня нога піднята.'}]},
+ {id:'bd',l:2,n:'Bird dog',v:V2,t:486,h:10,
+  act:'z',m:'розгиначі спини й сідниці, без обертання таза',
+  x:'Рачки. Протилежні рука (кулак) і нога. Тисни рукою в підлогу, ногу високо не задирай.',
+  lv:[{k:'Утримання',f:'bd',d:'≥ 10 с на бік'},
+      {k:'Кола чи квадрати',f:'bds',d:'після 10 с утримання',h2:'Повільно малюй рукою й ногою кола чи квадрати.'},
+      {k:'Кулак до коліна',f:'bdt',d:'повільно, кор напружений',h2:'Зведи кулак і коліно під тілом і знову витягни.'}]},
+ {id:'br',l:3,n:'Сідничний міст',
+  act:'z',m:'великий сідничний: розгинання стегна',
+  x:'Плечі й стопи на підлозі. Вгорі плечі, таз і коліна — одна лінія.',
+  lv:[{k:'На двох ногах',f:'br',d:'2 × 8–12',u:ACE+'49/glute-bridge/',w:'ACE'},
+      {k:'Нога вгорі',f:'bre',d:'2 × 8–12',h2:'Піднявся — випрями одну ногу, поверни, опустись.',u:ACE+'145/glute-bridge-single-leg-progression/',w:'ACE'},
+      {k:'На одній нозі',f:'br1',d:'2 × 8–12 на ногу',u:ACE+'145/glute-bridge-single-leg-progression/',w:'ACE'},
+      {k:'Зал: спина на лаві',f:'brh',d:'2 × 8–12, +2–10% ваги',h2:'Верх спини на лаві, гантель на стегнах, далі штанга.',u:ACE+'367/elevated-glute-bridge/',w:'ACE'}]},
+ {id:'qk',l:3,n:'Нога вгору рачки',
+  act:'z',m:'великий сідничний: розгинання стегна',
+  x:'Долоні під плечима, коліна під стегнами. Ногу піднімай лише до висоти, де поперек не прогинається.',
+  lv:[{k:'Нога вгору',f:'qk',d:'2 × 8–12 на ногу',h2:'Коліно лишається зігнутим, рух лише в кульшовому суглобі.',u:ACE+'270/quadruped-bent-knee-hip-extensions/',w:'ACE'},
+      {k:'Гантель під коліном',f:'qkd',d:'2 × 8–12, +2–10% ваги',h2:'Затисни легку гантель у згині коліна.',u:ACE+'270/quadruped-bent-knee-hip-extensions/',w:'ACE'}]},
+ {id:'fh',l:3,n:'Відведення ноги рачки',
+  act:'z',m:'середній сідничний: відведення стегна',
+  x:'Долоні під плечима, коліна під стегнами, спина довга, кор напружений. Коліно весь час зігнуте.',
+  lv:[{k:'Коліно зігнуте',f:'fh',d:'10–12 на ногу × 2–3, відпочинок 30–45 с',h2:'Відводь ногу в бік, поки стегно майже не стане паралельним підлозі, і повільно опускай.',u:'https://www.acefitness.org/resources/pros/expert-articles/7409/7-new-moves-to-challenge-your-glutes-and-hamstrings/',w:'ACE'},
+      {k:'Розгинання коліна вгорі',f:'fhx',d:'10–12 на ногу × 2–3, відпочинок 30–45 с',h2:'Угорі розігни коліно, зігни назад і тоді опускай.',u:'https://www.acefitness.org/resources/pros/expert-articles/7409/7-new-moves-to-challenge-your-glutes-and-hamstrings/',w:'ACE'},
+      {k:'Протилежна рука вгору',f:'fhh',d:'10–15 на ногу',h2:'Після ~5 повторів відірви протилежну долоню від підлоги на ~2,5 см. Плечі й таз рівні.',u:'https://www.acefitness.org/resources/pros/expert-articles/6402/5-ab-exercises-no-crunches-no-equipment/',w:'ACE'}]},
+ {id:'rdl',l:3,n:'Тяга на одній нозі',
+  act:'z',m:'задню поверхню стегна й сідниці в розтягнутому положенні',
+  x:'Нахил від стегна, спина рівна, вільна нога йде назад в одну лінію з корпусом.',
+  lv:[{k:'Без ваги',f:'rdl',d:'2 × 8–12 на ногу',u:ACE+'329/single-leg-romanian-deadlift/',w:'ACE'},
+      {k:'З гантеллю чи рюкзаком',f:'rdld',d:'2 × 8–12 на ногу, +2–10% ваги',u:ACE+'329/single-leg-romanian-deadlift/',w:'ACE'},
+      {k:'Зал: штанга, дві ноги',f:'rdlb',d:'2 × 8–12, +2–10% ваги',h2:'Таз назад, штанга ковзає по стегнах, спина рівна, вагу не форсуй.',u:ACE+'317/romanian-deadlift/',w:'ACE'}]},
+ {id:'bss',l:3,n:'Болгарський присід',
+  act:'z',m:'сідниці й передню поверхню стегна передньої ноги',
+  x:'Задня стопа на лаві на висоті коліна. Присідай на передній нозі: заднє коліно опускай до підлоги, не торкаючись; спина рівна.',
+  lv:[{k:'Без ваги',f:'bss',d:'3–4 × 8–10 на ногу, відпочинок 45 с',h2:'Руки на поясі.',u:ACE+'366/bulgarian-split-squat/',w:'ACE'},
+      {k:'Гиря перед грудьми',f:'bssg',d:'3–4 × 8–10 на ногу, відпочинок 45 с',h2:'Гирю тримай обома руками перед грудьми.',u:'https://www.acefitness.org/education-and-resources/professional/expert-articles/6550/exercise-swaps-do-this-not-that/',w:'ACE'},
+      {k:'Гиря в протилежній руці',f:'bssc',d:'3–4 × 8–10 на ногу',h2:'Передня нога права — гиря в лівій руці, рука пряма.',u:ACE+'366/bulgarian-split-squat/',w:'ACE'},
+      {k:'Поворот до передньої ноги',f:'bssr',d:'3–4 × 8–10 на ногу',h2:'Гиря в протилежній руці. Присідаючи, поверни корпус на 45° до передньої ноги.',u:ACE+'366/bulgarian-split-squat/',w:'ACE'}]},
+ {id:'iytw',l:3,n:'Літери I-Y-T-W',
+  act:'z',m:'нижню трапецію, ромбоподібні, розгиначі грудного відділу',
+  x:'Лопатки вниз і назад, долоні всередину (у T — уперед). Літери по черзі: I, Y, T, W.',
+  lv:[{k:'Стоячи',f:'iytws',d:'утримання 5–10 с, 2–4 рази на літеру',h:10,h2:'Стоячи рівно, руки прямі.',u:'https://www.acefitness.org/certifiednewsarticle/2660/a-commonsense-approach-to-addressing-shoulder-instability/',w:'ACE, стаття без показу'},
+      {k:'Лежачи на животі',f:'iytw',d:'утримання 5–10 с, 2–4 рази на літеру',h:10,h2:'Обличчям униз, руки над підлогою. Підйом — плечима, не попереком.',u:ACE+'249/prone-scapular-shoulder-stabilization-series-i-y-t-w-o-formation/',w:'ACE'}]},
+ {id:'row',l:3,n:'Тяга гумою чи блоку',
+  act:'z',m:'ромбоподібні, середню трапецію, найширші',
+  x:'Лікті назад уздовж тіла, лопатки разом.',
+  lv:[{k:'Тяга гумою',f:'row',d:'10 × 3, утримання 3 с',h:3,h2:'Тяга гумою з кивком, лопатки разом.',u:'https://northcheshireandmersey.nhs.uk/media/cq5b2ddw/neck-strengthening-exercises-patient-advice-sheet.pdf',w:'NHS'},
+      {k:'Зал: тяга блоку сидячи',f:'row',d:'2 × 8–12, +2–10% ваги',u:ACE+'48/seated-row/',w:'ACE'}]},
+ {id:'fp',l:3,n:'Тяга до обличчя',
+  act:'z',m:'задні дельти, середню й нижню трапецію, м’язи, що повертають плече назовні',
+  x:'Обличчям до блоку чи гуми, ноги на ширині стегон, коліна трохи зігнуті, груди вгору. Лікті назад, пауза 2–3 с, повільно назад.',
+  lv:[{k:'Гумою',f:'fpb',d:'2 × 8–12, пауза 2–3 с',h:3,h2:'Гума закріплена на рівні плечей.',u:ACE+'336/high-row/',w:'ACE'},
+      {k:'Зал: блок з канатом',f:'fp',d:'2 × 8–12, +2–10% ваги',h:3,h2:'Блок на висоті плечей, канат, долоні вниз. Тягни, поки кисті не будуть перед плечима.',u:ACE+'336/high-row/',w:'ACE'},
+      {k:'Зал: лікті в сторони',f:'fpw',d:'2 × 8–12',h:3,h2:'Тягни канат до обличчя: кисті до вух, у кінці розведи лікті в сторони.',u:ACE+'336/high-row/',w:'ACE, базовий рух'}]},
+ {id:'oh',l:3,n:'Розгинання рук з-за голови',
+  act:'z',m:'трицепс, найбільше його довгу голову',
+  x:'Корпус напружений, плечі нерухомі — згинається й розгинається лише лікоть.',
+  lv:[{k:'Гантель двома руками',f:'ohd',d:'2 × 8–12',h2:'Гантель обома руками над головою. Опускай за голову, поки лікоть не зігнеться на 90°.',u:ACE+'74/triceps-extension/',w:'ACE'},
+      {k:'Зал: блок з канатом',f:'oh',d:'2 × 8–12, +2–10% ваги',h2:'Спиною до блоку, ноги в розножці, легкий нахил уперед від стегон. Канат за головою — розгинай руки вгору-вперед, у кінці розводь канат.',u:'https://www.acefitness.org/resources/pros/expert-articles/6112/6-exercises-for-stronger-triceps/',w:'ACE, стаття'}]},
+ {id:'sap',l:3,n:'Планка',h:10,
+  act:'z',m:'кор: стабільність проти обертання',
+  x:'Таз не обертай і не провалюй.',
+  lv:[{k:'Звичайна',f:'plank',d:'утримання 5+ с',u:ACE+'32/front-plank/',w:'ACE'},
+      {k:'На одній руці',f:'sap',d:'утримання, таз рівно',u:ACE+'321/single-arm-plank/',w:'ACE'}]},
+ {id:'pec',l:3,n:'Розтяжка грудних у дверях',d:'10 с × 10 на кожен бік',h:10,u:'https://yourhealth.leicestershospitals.nhs.uk/library/csi/therapies/physiotherapy/4419-exercises-to-help-manage-your-thoracic-outlet-syndrome-tos/file',w:'NHS, с. 3',
+  act:'s',m:'великий і малий грудні',
+  x:'Передпліччя на одвірку, лікоть 90°, крок уперед.',
+  nolv:''}
+];
+A.forEach((e,i)=>e.i=i);
+const byId=Object.fromEntries(A.map(e=>[e.id,e]));
+const ACT={s:'Розтягує',z:'Зміцнює',m:'Рухливість'};
+
+/* ---------- state ---------- */
+const load=k=>{try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return{}}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let done=load('as-done'),lvl=load('as-lvl');
+const cur=e=>e.lv?e.lv[Math.min(lvl[e.id]||0,e.lv.length-1)]:{};
+
+/* ---------- rendering ---------- */
+const ts=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const drawOf=f=>f.draw||body;
+const stIdx=f=>f.st??(f.ls?1:0);
+const endPose=f=>f.seq?f.seq[stIdx(f)]:f.b;
+const frame=(f,P,i)=>(f.fg?f.fg(P):'')+drawOf(f)(P)+(f.fa?f.fa(P):'')+(f.ls?big(f.ls[i]):'');
+const svgOf=(key,name)=>{const f=F[key];const g=f.gh?[].concat(f.gh).map(p=>drawOf(f)(p,1)).join(''):f.seq?'':drawOf(f)(f.a,1);
+ return `<svg viewBox="${f.vb}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Схема: ${name}"><g>${f.bg()}${g}</g><g class="mv">${frame(f,endPose(f),stIdx(f))}</g><g>${f.ar}</g></svg>`};
+const card=e=>{const V=cur(e),key=V.f||e.id,d=V.d||e.d,h=V.h??e.h,u=V.u||e.u,w=V.w||e.w,v=V.v||e.v,t=V.t??e.t;const j=Math.min(lvl[e.id]||0,(e.lv||[0]).length-1);
+ return `<li id="c-${e.id}" class="${done[e.id]?'ok':''}">
+ <div class="fig" data-k="${key}" data-o="${(e.i*.37).toFixed(2)}">${svgOf(key,e.n)}</div>
+ <div class="bd">
+  <div class="hd"><button class="chk" type="button" data-id="${e.id}" aria-pressed="${!!done[e.id]}" aria-label="Виконано: ${e.n}">${num[e.id]}</button><div><p class="nm">${e.n}</p><p class="dose">${d}</p></div></div>
+  <p class="why"><span class="act ${e.act}">${ACT[e.act]}</span>${e.m}</p>
+  ${e.lv?`<p class="cap">Варіанти, від легкого до складного:</p><div class="lv" role="group" aria-label="Варіант">${e.lv.map((L,n)=>`<button type="button" class="lvb" data-id="${e.id}" data-j="${n}" aria-pressed="${n===j}">${n+1} · ${L.k}</button>`).join('')}</div>`:`<p class="cap">${e.nolv}</p>`}
+  ${V.h2?`<p class="how">${V.h2}</p>`:''}
+  <p class="how">${e.x}</p>
+  <div class="row">${v?`<a class="btn play" href="${v}${t}s" target="_blank" rel="noopener">▶ Відео ${ts(t)}</a>`:''}${u?`<a class="btn play" href="${u}" target="_blank" rel="noopener">▶ Показ · ${w}</a>`:''}${h?`<button class="btn tmr" type="button" data-h="${h}">${h} с</button>`:''}</div>
+ </div></li>`};
+
+/* ---------- animation: plays even with system reduce-motion (asked for); figures on screen only, ~25 fps ---------- */
+const on=new Set();
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>{for(const x of es){if(x.isIntersecting)on.add(x.target);else on.delete(x.target)}}):null;
+const watch=el=>{if(io)io.observe(el);else on.add(el)};
+/* two ways to group the same cards; numbers follow the order on screen */
+const GROUPS={
+ act:[{h:'Рухливість',lead:'Розминка: суглоби в повній амплітуді.',ids:['sq','sh','tx']},
+  {h:'Сила: кор, спина й плечі',lead:'Бокова планка й bird dog — з трійки McGill. Утримання по 10 с, кнопка «10 с» запускає таймер.',ids:['sp','bd','sap','iytw','row','fp','oh']},
+  {h:'Сила: таз і стегна',lead:'Розгинання й відведення стегна — те, чого сидіння не дає.',ids:['br','qk','fh','rdl','bss']},
+  {h:'Розтяжка',lead:'Наприкінці сесії. Тягни не сильніше за 3–4 з 10.',ids:['ham','hf','add','pec']}],
+ zone:[{h:'Стегна й таз',lead:'',ids:['sq','ham','hf','add','br','qk','fh','rdl','bss']},
+  {h:'Кор',lead:'',ids:['sp','bd','sap']},
+  {h:'Верх спини й плечі',lead:'',ids:['sh','tx','iytw','row','fp','oh','pec']}]};
+const num={};
+let gm='act';try{gm=localStorage.getItem('as-grp')||'act'}catch(e){}
+if(!GROUPS[gm])gm='act';
+function renderAll(){
+ const root=document.getElementById('groups');
+ root.querySelectorAll('.fig').forEach(el=>{if(io)io.unobserve(el);on.delete(el)});
+ let n=0;
+ root.innerHTML=GROUPS[gm].map(g=>{const items=g.ids.map(id=>{num[id]=++n;return card(byId[id])}).join('');
+  return `<h3 class="gh">${g.h}</h3>${g.lead?`<p class="lead">${g.lead}</p>`:''}<ol>${items}</ol>`}).join('');
+ root.querySelectorAll('.fig').forEach(watch);
+ document.querySelectorAll('.gbtn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===gm));
+}
+renderAll();
+const still=el=>{const f=F[el.dataset.k];if(f)el.querySelector('.mv').innerHTML=frame(f,endPose(f),stIdx(f))};
+
+/* ---------- progress, timers, variants, pause ---------- */
+const fill=document.getElementById('fill'),cnt=document.getElementById('cnt'),ab=document.getElementById('anim');
+const upd=()=>{const n=A.filter(e=>done[e.id]).length;fill.style.width=(n/A.length*100)+'%';cnt.textContent=n+' з '+A.length};
+upd();
+let playing=true;
+document.addEventListener('click',ev=>{
+ const c=ev.target.closest('.chk');
+ if(c){const id=c.dataset.id;done[id]=!done[id];if(!done[id])delete done[id];put('as-done',done);
+  document.getElementById('c-'+id).classList.toggle('ok',!!done[id]);c.setAttribute('aria-pressed',!!done[id]);upd();return}
+ const b=ev.target.closest('.lvb');
+ if(b){const e=byId[b.dataset.id];lvl[e.id]=+b.dataset.j;put('as-lvl',lvl);
+  const li=document.getElementById('c-'+e.id);const old=li.querySelector('.fig');if(io)io.unobserve(old);on.delete(old);
+  li.outerHTML=card(e);const nl=document.getElementById('c-'+e.id);watch(nl.querySelector('.fig'));
+  nl.querySelector(`.lvb[data-j="${lvl[e.id]}"]`).focus();return}
+ const gb=ev.target.closest('.gbtn');
+ if(gb){gm=gb.dataset.g;try{localStorage.setItem('as-grp',gm)}catch(e){}renderAll();if(!playing)document.querySelectorAll('.fig').forEach(still);return}
+ const t=ev.target.closest('.tmr');
+ if(t&&!t.classList.contains('run')){let s=+t.dataset.h;t.classList.add('run');t.textContent=s+' с';
+  const iv=setInterval(()=>{s--;if(s>0){t.textContent=s+' с'}else{clearInterval(iv);t.classList.remove('run');t.textContent='Готово · ще раз';try{navigator.vibrate&&navigator.vibrate(200)}catch(e){}}},1000);return}
+ if(ev.target.id==='anim'){playing=!playing;ab.textContent=playing?'⏸ Пауза анімації':'▶ Анімація';ab.setAttribute('aria-pressed',playing);if(!playing)document.querySelectorAll('.fig').forEach(still);return}
+ if(ev.target.id==='reset'){done={};put('as-done',done);document.querySelectorAll('li.ok').forEach(li=>li.classList.remove('ok'));document.querySelectorAll('.chk').forEach(x=>x.setAttribute('aria-pressed','false'));upd()}
+});
+
+const ease=q=>.5-.5*Math.cos(Math.PI*q);
+let last=0,fr=0;
+const tick=now=>{
+ if(playing&&now-last>40){last=now;fr++;document.documentElement.dataset.fr=fr;
+  for(const el of on){const f=F[el.dataset.k];if(!f)continue;const tt=now/1000+(+el.dataset.o);let P,i=0;
+   if(f.seq){const n=f.seq.length,hd=f.hold??1,mv=f.mv??.6,per=hd+mv,c=tt%(n*per);i=Math.floor(c/per);const r=c-i*per;const q=r<hd?0:ease((r-hd)/mv);const j=(i+1)%n;P=mix(f.seq[i],f.seq[j],q);if(q>=.5)i=j}
+   else{const c=tt%3.8,e=ease(c<1?c:c<2.2?1:c<3.2?1-(c-2.2):0);P=f.pk?f.pk(e):mix(f.a,f.b,e)}
+   el.querySelector('.mv').innerHTML=frame(f,P,i)}}
+ requestAnimationFrame(tick);};
+requestAnimationFrame(tick);
+}
+</script>
+<script>document.querySelectorAll('.langs a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('as-lang',a.dataset.l)}catch(e){}}))</script></body>
+</html>
